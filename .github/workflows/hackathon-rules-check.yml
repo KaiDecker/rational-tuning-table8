@@ -1,0 +1,25 @@
+name: Check official hackathon sources
+on:
+  push:
+    branches: [check-hackathon-rules]
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          mkdir evidence
+          base=https://huggingface.co
+          curl -fsSL --retry 2 "$base/spaces/Neurips-2026-MLIntern-Repro/README/raw/main/README.md" -o evidence/rules.md
+          curl -fsSL --retry 2 "$base/api/spaces/Neurips-2026-MLIntern-Repro/README" -o evidence/rules-space.json
+          curl -fsSL --retry 2 "$base/api/spaces?author=Neurips-2026-MLIntern-Repro&limit=100" -o evidence/public-spaces.json
+          curl -fsSL --retry 2 "$base/datasets/Neurips-2026-MLIntern-Repro/papers/raw/main/site/p/2501.09345.json" -o evidence/claim.json
+          curl -fsSL --retry 2 https://raw.githubusercontent.com/huggingface/hub-docs/main/docs/hub/spaces-sdks-static.md -o evidence/static-doc.md
+          getent ahostsv4 huggingface.co > evidence/hub-addresses.txt
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: official-sources
+          path: evidence
