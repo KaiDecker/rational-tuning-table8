@@ -1,9 +1,12 @@
 """CascadeLab Gradio workflow."""
 
+import html
 import json
 import os
 from pathlib import Path
 import sys
+from tempfile import NamedTemporaryFile
+from time import time
 
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 os.environ.setdefault("OMP_NUM_THREADS", "1")
@@ -12,7 +15,7 @@ os.environ.setdefault("GRADIO_ANALYTICS_ENABLED", "False")
 import gradio as gr
 import plotly.graph_objects as go
 
-from engine import MODEL_NAMES, OPTIMIZERS, example_data, read_csv, run_optimizers
+from engine import MODEL_NAMES, OBJECTIVES, OPTIMIZERS, example_data, read_csv, run_optimizers
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,6 +25,7 @@ NAMES = {"mmlu": "MMLU", "medmcqa": "MedMCQA", "triviaqa": "TriviaQA",
          "xsum": "XSum", "gsm8k": "GSM8K", "truthfulqa": "TruthfulQA"}
 COLORS = {"Rational Tuning": "#207c67", "HEBO": "#5e50a2", "Grid Search": "#a95b2b"}
 REPORT_URL = "https://github.com/KaiDecker/rational-tuning-table8/blob/main/work/table8_results.md"
+EXPORTS = Path(gr.utils.get_upload_folder()) / "cascadelab-exports"
 
 
 def load_json(path):
@@ -39,14 +43,17 @@ def configure_source(path, source):
     return gr.update(choices=names, value=names), gr.update(maximum=total, value=min(30, total)), costs
 
 
-def optimize(source, path, cascade, costs, count, seed, weight, methods, progress=gr.Progress()):
+def optimize(source, path, cascade, costs, count, seed, weight, methods, objective=OBJECTIVES[0],
+             limit=4., search_order=True, calibrate=False, progress=gr.Progress()):
     try:
         if source == "Upload CSV" and not path:
             raise ValueError("Upload the train/test CSV first.")
         data = example_data() if source == "Synthetic example" else read_csv(path)
         prices = [float(item) for item in costs.split(",")]
-        curves, rows, n_test = run_optimizers(data, cascade, prices, count, seed, weight, methods,
-                                             lambda value, label: progress(value, desc=label))
+        curves, rows, config = run_optimizers(
+            data, cascade, prices, count, seed, weight, methods,
+            lambda value, label: progress(value, desc=label), objective=objective,
+            limit=limit, search_order=search_order, calibrate=calibrate)
     except (ValueError, RuntimeError, TypeError, OSError, OverflowError) as error:
         raise gr.Error(str(error)) from None
     figure = go.Figure()
@@ -56,10 +63,32 @@ def optimize(source, path, cascade, costs, count, seed, weight, methods, progres
         figure.add_scatter(x=[cost], y=[100 * error], mode="markers", name=method, showlegend=False,
                            marker={"color": COLORS[method], "symbol": "diamond-open", "size": 14, "line": {"width": 2}},
                            hovertemplate="Selected policy<br>Cost %{x:.3f}<br>Error %{y:.2f}%<extra></extra>")
+    if objective == OBJECTIVES[0]:
+        figure.add_vline(x=limit, line_dash="dot", annotation_text="Cost budget")
+    elif objective == OBJECTIVES[1]:
+        figure.add_hline(y=limit, line_dash="dot", annotation_text="Error target")
     figure.update_layout(template="plotly_white", xaxis_title="Mean cost per query (your units)",
                          yaxis_title="Held-out error (%)", margin=dict(l=58, r=24, b=52, t=25),
                          legend=dict(orientation="h", y=1.06), height=380)
-    return figure, rows, f"Scored {n_test} held-out rows. Diamonds mark the policy selected at λ = {weight:g}."
+    best = next(row for row in config["policies"] if row["method"] == config["recommended_method"])
+    order = " → ".join(model["name"] for model in config["models"])
+    order = html.escape(order).replace("`", "&#96;")
+    thresholds = ", ".join(f"{value:.4f}" for value in best["thresholds"])
+    status = (f"**{best['method']} · {order}**\n\n"
+              f"Thresholds `{thresholds}`. Held-out mean cost **{best['test_mean_cost']:.4g}** and error "
+              f"**{100 * best['test_error']:.2f}%** across {config['test_rows']} rows.")
+    if not config["training_target_met"]:
+        status += "\n\nThe target was outside the policies found on the training draw. Showing the closest available policy."
+    elif ((objective == OBJECTIVES[0] and best["test_mean_cost"] > limit + 1e-12)
+          or (objective == OBJECTIVES[1] and 100 * best["test_error"] > limit + 1e-12)):
+        status += "\n\nThe training estimate met the target. The held-out measurement exceeded it."
+    EXPORTS.mkdir(parents=True, exist_ok=True)
+    for previous in EXPORTS.glob("*-cascade.json"):
+        if previous.stat().st_mtime < time() - 3600:
+            previous.unlink(missing_ok=True)
+    with NamedTemporaryFile(mode="w", encoding="utf-8", suffix="-cascade.json", dir=EXPORTS, delete=False) as file:
+        json.dump(config, file, indent=2, allow_nan=False)
+    return figure, rows, status, file.name
 
 
 def reproduction_rows():
@@ -102,7 +131,7 @@ CSS = """
 .cascadelab-header p {max-width: 65ch; font-size: 1.05rem;}
 """
 
-with gr.Blocks(title="CascadeLab") as demo:
+with gr.Blocks(title="CascadeLab", delete_cache=(3600, 3600)) as demo:
     gr.Markdown("# CascadeLab\nTune an LLM cascade, compare held-out cost and error, and inspect the Table 8 evidence.",
                 elem_classes=["cascadelab-header"])
     with gr.Tab("Cascade Builder"):
@@ -111,24 +140,36 @@ with gr.Blocks(title="CascadeLab") as demo:
             upload = gr.File(label="Dataset", file_types=[".csv"], type="filepath", visible=False)
         gr.Markdown("Upload a CSV with a `split` column (`train` or `test`) and matched "
                     "`confidence_MODEL` and `correct_MODEL` columns for 2–4 models. Confidence values should "
-                    "already be calibrated. Select models in routing order.")
+                    "be in [0, 1]. Enable calibration to fit a mapping from scores to correctness on the training draw.")
         with gr.Row():
-            cascade = gr.Dropdown(list(MODEL_NAMES), value=list(MODEL_NAMES), multiselect=True, label="Model order")
-            costs = gr.Textbox(value="1, 4, 16", label="Stage costs in routing order")
+            cascade = gr.Dropdown(list(MODEL_NAMES), value=list(MODEL_NAMES), multiselect=True, label="Available models")
+            costs = gr.Textbox(value="1, 4, 16", label="Costs in the displayed model order")
+        with gr.Row():
+            search_order = gr.Checkbox(value=True, label="Recommend routing order")
+            calibrate = gr.Checkbox(value=False, label="Fit confidence calibration from training labels")
     with gr.Tab("Optimizer"):
         with gr.Row():
             count = gr.Slider(20, 120, value=30, step=1, label="Training examples")
             seed = gr.Number(value=2026, precision=0, label="Training seed")
-            weight = gr.Slider(0, 4, value=.5, step=.025, label="Normalized cost weight λ")
+        with gr.Row():
+            objective = gr.Radio(list(OBJECTIVES), label="Decision objective", value=OBJECTIVES[0])
+            limit = gr.Number(value=4., label="Maximum mean cost")
+            weight = gr.Slider(0, 4, value=.5, step=.025, label="Normalized cost weight λ", visible=False)
+        objective.change(lambda value: (
+            gr.update(visible=value != OBJECTIVES[2], label="Maximum error (%)" if value == OBJECTIVES[1] else "Maximum mean cost"),
+            gr.update(visible=value == OBJECTIVES[2])),
+            objective, [limit, weight], queue=False)
         methods = gr.CheckboxGroup(list(OPTIMIZERS), value=list(OPTIMIZERS), label="Optimizers")
-        gr.Markdown("RT uses the pinned Markov–copula implementation with a smaller integration grid for interactive runs. "
-                    "HEBO and grid search reuse the reproduction routines. The sample data are synthetic.")
+        gr.Markdown("**Interactive CPU mode.** RT uses a smaller integration grid. The Reproduction tab contains the archived Table 8 experiment. "
+                    "Routing order and thresholds are selected from the training draw. Error and cost are then measured on held-out rows.")
         run = gr.Button("Tune cascade", variant="primary")
         status = gr.Markdown()
+        download = gr.DownloadButton("Download policy JSON")
         figure = gr.Plot(label="Held-out cost and error")
-        policy = gr.Dataframe(headers=["Method", "Mean cost", "Test error (%)", "Normalized AUC",
-                                      "Thresholds in routing order", "Search budget"],
-                              datatype=["str", "number", "number", "number", "str", "str"], interactive=False)
+        policy = gr.Dataframe(headers=["Method", "Train cost", "Train expected error (%)", "Test cost",
+                                      "Test error (%)", "Test AUC", "Seconds", "Training target", "Search budget"],
+                              datatype=["str", "number", "number", "number", "number", "number", "number", "str", "str"],
+                              interactive=False)
     with gr.Tab("Reproduction"):
         gr.Markdown("## Table 8 and independent replay\n"
                     "The paper reported a significant RT advantage on all four designated benchmarks. "
@@ -162,8 +203,9 @@ with gr.Blocks(title="CascadeLab") as demo:
     source.change(lambda choice: gr.update(visible=choice == "Upload CSV"), source, upload, queue=False)
     gr.on(triggers=[source.change, upload.change], fn=lambda choice, file: configure_source(file, choice),
           inputs=[source, upload], outputs=[cascade, count, costs], queue=False)
-    run.click(optimize, inputs=[source, upload, cascade, costs, count, seed, weight, methods],
-              outputs=[figure, policy, status], api_name="optimize", concurrency_limit=1)
+    run.click(optimize, inputs=[source, upload, cascade, costs, count, seed, weight, methods,
+                              objective, limit, search_order, calibrate],
+              outputs=[figure, policy, status, download], api_name="optimize", concurrency_limit=1)
 
 
 if __name__ == "__main__":

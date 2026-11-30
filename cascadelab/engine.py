@@ -3,16 +3,20 @@
 import csv
 from functools import lru_cache
 from importlib import import_module
+from itertools import permutations, product
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
+from time import perf_counter
 
 import numpy as np
 
 
 MODEL_NAMES = ("Swift", "Core", "Expert")
 OPTIMIZERS = ("Rational Tuning", "HEBO", "Grid Search")
+OBJECTIVES = ("Lowest error within budget", "Lowest cost within error target", "Weighted trade-off")
 AUTHOR_COMMIT = "0d9c8610de48960420ec2352855555a8c1e2c52f"
 NIAGARA_COMMIT = "8f7299a5aa9e4af44feaf780356b24c304011abc"
 
@@ -23,7 +27,7 @@ def example_data():
     logits = difficulty + rng.normal(0, .7, (320, 3)) + np.array([-.25, .45, 1.2])
     confidence = 1 / (1 + np.exp(-logits))
     correct = rng.random(confidence.shape) < confidence
-    return MODEL_NAMES, confidence[:120], confidence[120:], correct[120:]
+    return MODEL_NAMES, confidence[:120], correct[:120], confidence[120:], correct[120:]
 
 
 def read_csv(path):
@@ -34,9 +38,11 @@ def read_csv(path):
             raise ValueError("CSV column names must be unique.")
         names = tuple(header.removeprefix("confidence_") for header in headers if header.startswith("confidence_"))
         fields = ["split", *[prefix + name for prefix in ("confidence_", "correct_") for name in names]]
-        if not 2 <= len(names) <= 4 or any(not name or len(name) > 32 for name in names) or not set(fields) <= set(headers):
-            raise ValueError("Provide split and matching confidence_MODEL and correct_MODEL columns for 2–4 models.")
-        train, test, correct = [], [], []
+        if (not 2 <= len(names) <= 4 or any(not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,31}", name) for name in names)
+                or not set(fields) <= set(headers)):
+            raise ValueError("Provide split and matched confidence_MODEL and correct_MODEL columns for 2–4 models. "
+                             "Use identifiers of up to 32 letters, digits, periods, underscores, colons, slashes or hyphens.")
+        train, train_correct, test, correct = [], [], [], []
         for i, row in enumerate(rows):
             if i >= 2000:
                 raise ValueError("The CPU sandbox accepts at most 2,000 rows.")
@@ -46,6 +52,7 @@ def read_csv(path):
                 raise ValueError("Confidences must be finite values from 0 to 1 and correctness must be 0 or 1.")
             if row["split"] == "train":
                 train.append(confidence)
+                train_correct.append(labels)
             elif row["split"] == "test":
                 test.append(confidence)
                 correct.append(labels)
@@ -53,7 +60,7 @@ def read_csv(path):
                 raise ValueError("Each split must be train or test.")
     if len(train) < 20 or len(test) < 10:
         raise ValueError("Provide at least 20 training rows and 10 test rows.")
-    return names, np.asarray(train), np.asarray(test), np.asarray(correct)
+    return names, np.asarray(train), np.asarray(train_correct), np.asarray(test), np.asarray(correct)
 
 
 @lru_cache(maxsize=1)
@@ -85,8 +92,53 @@ def score(confidence, correctness, costs, thresholds):
                             1 - correctness[np.arange(len(confidence)), selected].mean(axis=1)))
 
 
-def run_optimizers(data, cascade, costs, n_train, seed, preference, methods, progress=lambda *_: None):
-    names, train, test, correct = data
+def select_policy(estimates, objective, limit, weight):
+    cost, error = estimates.T
+    if objective == OBJECTIVES[0]:
+        primary, secondary, feasible = error, cost, cost <= limit + 1e-12
+    elif objective == OBJECTIVES[1]:
+        primary, secondary, feasible = cost, error, error <= limit / 100 + 1e-12
+    else:
+        return int(np.argmin(error + weight * cost)), True
+    candidates = np.flatnonzero(feasible)
+    if not len(candidates):
+        return int(np.lexsort((primary, secondary))[0]), False
+    return int(candidates[np.lexsort((secondary[candidates], primary[candidates]))[0]]), True
+
+
+def calibrate_draw(train, correct, test):
+    from sklearn.linear_model import LogisticRegression
+
+    models = []
+    for index in range(train.shape[1]):
+        outcomes = correct[:, index]
+        if np.unique(outcomes).size != 2:
+            raise ValueError("Calibration needs both correct and incorrect labels per model. Increase the draw or use calibrated scores.")
+        models.append(LogisticRegression().fit(train[:, index:index + 1], outcomes))
+
+    def transform(scores):
+        return np.column_stack([model.predict_proba(scores[:, i:i + 1])[:, 1] for i, model in enumerate(models)])
+
+    parameters = [{"slope": float(model.coef_[0, 0]), "intercept": float(model.intercept_[0])} for model in models]
+    return transform(train), transform(test), parameters
+
+
+def recommend_order(train, costs, objective, limit, preference):
+    candidates = []
+    orders = []
+    for order in permutations(range(train.shape[1])):
+        values = train[:, order]
+        grids = [[-1., *np.quantile(col, [.2, .4, .6, .8]), 1.] for col in values[:, :-1].T]
+        estimates = score(values, values, np.cumsum(costs[list(order)]), np.asarray(list(product(*grids))))
+        candidates.extend(estimates)
+        orders.extend([order] * len(estimates))
+    index, _ = select_policy(np.asarray(candidates), objective, limit, preference)
+    return list(orders[index])
+
+
+def run_optimizers(data, cascade, costs, n_train, seed, preference, methods, progress=lambda *_: None,
+                   *, objective=OBJECTIVES[2], limit=4., search_order=False, calibrate=False):
+    names, train, train_correct, test, correct = data
     if len(cascade) < 2 or len(set(cascade)) != len(cascade) or any(name not in names for name in cascade):
         raise ValueError("Select at least two distinct models in routing order.")
     costs = np.asarray(costs, dtype=float)
@@ -99,10 +151,26 @@ def run_optimizers(data, cascade, costs, n_train, seed, preference, methods, pro
         raise ValueError(f"Use 20–{len(train)} training rows and an integer seed from 0 to 4,294,967,295.")
     if not methods or any(method not in OPTIMIZERS for method in methods) or not 0 <= preference <= 4:
         raise ValueError("Select an optimizer and use a cost weight from 0 to 4.")
+    if objective not in OBJECTIVES or not np.isfinite(limit) or limit < 0:
+        raise ValueError("Choose an objective and a finite, nonnegative target.")
+    if objective == OBJECTIVES[1] and limit > 100:
+        raise ValueError("The error target must be between 0 and 100 percent.")
     positions = [names.index(name) for name in cascade]
     draw = np.random.default_rng(seed).choice(len(train), n_train, replace=False)
     train = train[draw][:, positions]
+    train_correct = train_correct[draw][:, positions]
     test, correct = test[:, positions], correct[:, positions]
+    parameters = [None] * len(cascade)
+    if calibrate:
+        train, test, parameters = calibrate_draw(train, train_correct, test)
+    if search_order:
+        progress(0, "Comparing model orders on training rows")
+        span = max(float(costs.sum() - costs.min()), 1e-8)
+        order = recommend_order(train, costs, objective, limit, preference / span)
+        train, test, correct = train[:, order], test[:, order], correct[:, order]
+        costs, cascade, parameters = costs[order], [cascade[i] for i in order], [parameters[i] for i in order]
+    else:
+        order = list(range(len(cascade)))
     cumulative = np.cumsum(costs)
     # The displayed weight applies to the increase from the cheapest policy.
     weights = sorted({0., .025, .1, .4, 1.6, float(preference)})
@@ -112,8 +180,10 @@ def run_optimizers(data, cascade, costs, n_train, seed, preference, methods, pro
     endpoints = [[-1.] * dimension, [1.] * dimension]
     methods_output = []
     outcomes = {}
+    policies = []
     for number, method in enumerate(methods):
         progress(number / len(methods), method)
+        started = perf_counter()
         np.random.seed(seed)
         if method == "Rational Tuning":
             if np.any(np.ptp(train, axis=0) < .003):
@@ -147,13 +217,10 @@ def run_optimizers(data, cascade, costs, n_train, seed, preference, methods, pro
 
             thresholds = np.vstack((grid_thresholds(train, cumulative, paretoset), endpoints))
             budget = "2.5% quantile grid with Pareto filtering"
-        if method != "Grid Search":
-            points = np.asarray(endpoints + thresholds.tolist())
-            target = weights.index(preference) + len(endpoints)
-        else:
-            points = thresholds
-            training = score(train, train, cumulative, points)
-            target = int(np.argmin(training[:, 1] + preference * (training[:, 0] - cumulative[0]) / cost_span))
+        points = thresholds if method == "Grid Search" else np.vstack((thresholds, endpoints))
+        training = score(train, train, cumulative, points)
+        target, feasible = select_policy(training, objective, limit, preference / cost_span)
+        training_cost, training_error = training[target]
         test_scores = score(test, correct, cumulative, points)
         cost, error = test_scores[target]
         by_cost = {}
@@ -163,7 +230,20 @@ def run_optimizers(data, cascade, costs, n_train, seed, preference, methods, pro
         normalized = (sorted_points[:, 0] - cumulative[0]) / cost_span
         auc = float(np.dot(np.diff(normalized), (sorted_points[:-1, 1] + sorted_points[1:, 1]) / 2))
         outcomes[method] = (sorted_points, (cost, error))
-        methods_output.append((method, round(cost, 4), round(100 * error, 2), round(auc, 5),
-                               ", ".join(f"{value:.3f}" for value in points[target]), budget))
+        seconds = perf_counter() - started
+        methods_output.append((method, round(training_cost, 4), round(100 * training_error, 2),
+                               round(cost, 4), round(100 * error, 2), round(auc, 5), seconds,
+                               "Met" if feasible else "Best available", budget))
+        policies.append({"method": method, "thresholds": points[target].tolist(), "training_target_met": feasible,
+                         "training_mean_cost": float(training_cost), "training_expected_error": float(training_error),
+                         "test_mean_cost": float(cost), "test_error": float(error), "wall_seconds": seconds})
     progress(1, "Scored held-out test rows")
-    return outcomes, methods_output, len(test)
+    estimates = np.asarray([[p["training_mean_cost"], p["training_expected_error"]] for p in policies])
+    best, feasible = select_policy(estimates, objective, limit, preference / cost_span)
+    config = {"schema_version": 1, "objective": objective, "target": float(limit), "weight": float(preference),
+              "training_seed": seed, "training_rows": n_train, "test_rows": len(test),
+              "models": [{"name": name, "cost": float(cost), "calibration": params}
+                         for name, cost, params in zip(cascade, costs, parameters)],
+              "routing_rule": "Use the first model whose calibrated confidence exceeds its threshold. Always accept the final model.",
+              "recommended_method": policies[best]["method"], "training_target_met": feasible, "policies": policies}
+    return outcomes, methods_output, config

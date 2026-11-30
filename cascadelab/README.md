@@ -2,9 +2,11 @@
 
 Statistical optimization for cost-efficient LLM inference.
 
-Choose a cascade, set per-stage costs and select Rational Tuning, HEBO or Grid Search. Each selected optimizer runs on a common training draw and scores its policies on held-out rows. The built-in example uses synthetic confidences. To evaluate your own models, upload a CSV with `split`, `confidence_MODEL` and `correct_MODEL` columns. Use `train` and `test` for the split, calibrated scores in [0,1] and binary correctness. The builder supports 2–4 models.
+Select 2–4 available models, enter their costs and choose a cost budget, target error rate or weighted trade-off. The optional order search compares permutations with a coarse training-only grid. Each selected optimizer then searches thresholds for the recommended order on the same training draw. The app reports training estimates, held-out measurements and optimizer wall time. Download the chosen order, thresholds and optional logistic calibration parameters as JSON. Apply `sigmoid(slope × score + intercept)` when calibration parameters are present.
 
-Reproduction, Statistical Analysis and Evidence Explorer use the archived study. The interactive optimizer uses smaller RT integration grids and a short shared cost-weight sweep for CPU use. A point in the app identifies the threshold policy selected at the displayed normalized cost weight.
+The built-in example uses synthetic confidences. To evaluate your own models, upload a CSV with `split`, `confidence_MODEL` and `correct_MODEL` columns. Use `train` and `test` for the split, scores in [0,1] and binary correctness. Use calibrated scores directly or fit calibration on the training draw.
+
+Reproduction, Statistical Analysis and Evidence Explorer use the archived study and include the four training seeds where available. The interactive optimizer uses smaller RT integration grids and a short shared cost-weight sweep for CPU use. Diamonds identify the policies selected from training estimates. The displayed constraint line lets you compare those policies with the held-out target.
 
 ## Run locally without Docker
 

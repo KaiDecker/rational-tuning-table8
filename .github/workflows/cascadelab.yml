@@ -1,0 +1,36 @@
+name: CascadeLab Docker cold start
+on:
+  push:
+    paths:
+      - 'Dockerfile'
+      - '.dockerignore'
+      - 'cascadelab/**'
+      - '.github/workflows/cascadelab.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cold-start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the CPU image from scratch
+        run: docker build --pull --no-cache -t cascadelab-ci .
+      - name: Start a fresh container
+        run: docker run -d --name cascadelab-ci -p 127.0.0.1:7860:7860 cascadelab-ci
+      - name: Run the sample and uploaded-data workflows
+        run: |
+          for attempt in $(seq 1 60); do
+            if curl --fail --silent http://127.0.0.1:7860/config >/dev/null; then
+              docker exec cascadelab-ci python cascadelab/smoke.py http://127.0.0.1:7860
+              exit $?
+            fi
+            sleep 2
+          done
+          exit 1
+      - name: Print startup logs
+        if: always()
+        run: docker logs cascadelab-ci
