@@ -1,0 +1,37 @@
+# CascadeLab
+
+Statistical optimization for cost-efficient LLM inference.
+
+Choose a cascade, set per-stage costs and select Rational Tuning, HEBO or Grid Search. Each selected optimizer runs on a common training draw and scores its policies on held-out rows. The built-in example uses synthetic confidences. To evaluate your own models, upload a CSV with `split`, `confidence_MODEL` and `correct_MODEL` columns. Use `train` and `test` for the split, calibrated scores in [0,1] and binary correctness. The builder supports 2–4 models.
+
+Reproduction, Statistical Analysis and Evidence Explorer use the archived study. The interactive optimizer uses smaller RT integration grids and a short shared cost-weight sweep for CPU use. A point in the app identifies the threshold policy selected at the displayed normalized cost weight.
+
+## Run locally without Docker
+
+Use a fresh Python 3.11 environment and run from the repository root.
+
+```powershell
+python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.11.0+cpu
+python -m pip install -r cascadelab/requirements.txt
+python -m pip install --no-deps hebo==0.3.6
+python cascadelab/bootstrap.py
+```
+
+On Windows, set `$env:CASCADELAB_RUNTIME = Join-Path $env:TEMP "cascadelab-runtime"` before starting. With existing pinned checkouts, set `CASCADELAB_AUTHOR` and `CASCADELAB_NIAGARA` to their paths and run `python cascadelab/app.py`.
+
+## Run in Docker
+
+From the repository root, build and run the CPU image. At startup, CascadeLab fetches the pinned RT source files from GitHub. The image uses the public aggregate evidence and package dependencies.
+
+```sh
+docker build -t cascadelab .
+docker run --rm -p 7860:7860 cascadelab
+```
+
+Open http://localhost:7860.
+
+## Hugging Face Spaces
+
+Use a Docker Space with CPU Basic. Upload the files tracked in this repository. A Docker Space uses the root Dockerfile and port 7860. The repository README includes Space metadata. Startup requires network access to GitHub for the two pinned runtime repositories.
+
+[Table 8 report](../work/table8_results.md) · [Data and third-party materials](../DATA.md)

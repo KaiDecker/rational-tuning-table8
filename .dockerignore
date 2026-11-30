@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!cascadelab/
+!cascadelab/*.py
+!cascadelab/requirements.txt
+!work/
+!work/*.py
+!work/table8_replay_summary.json
+!work/table8_intervals.json
+!work/table8-robustness/
+!work/table8-robustness/seed-*/
+!work/table8-robustness/seed-*/summary.json
