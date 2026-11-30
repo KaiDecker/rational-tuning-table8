@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent Table 8 reproduction for the NeurIPS 2026 ML Intern Reproduction Hackathon.">
+  <title>Rational Tuning · Table 8 reproduction</title>
+  <style>
+    :root { color-scheme: light; background: #f1f4ef; color: #152c27; font: 16px/1.6 'Inter', system-ui, sans-serif; }
+    body { margin: 0; }
+    main { max-width: 930px; margin: auto; padding: clamp(1.2rem, 4vw, 3.5rem); }
+    header { border-bottom: 1px solid #a8bbb3; padding-bottom: 1.5rem; }
+    h1 { max-width: 18ch; font-size: clamp(2.15rem, 6vw, 4.5rem); line-height: 1.02; letter-spacing: -.05em; margin: .35em 0; }
+    h2 { font-size: 1.35rem; margin-top: 2rem; }
+    p { max-width: 72ch; }
+    .context { font-size: .83rem; color: #27554a; }
+    .results { padding: 1.2rem; background: #fff; border: 1px solid #a8bbb3; border-radius: .55rem; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; text-align: left; font-variant-numeric: tabular-nums; }
+    th, td { padding: .55rem .6rem; border-bottom: 1px solid #d8e2dc; }
+    td:last-child { white-space: nowrap; }
+    a { color: #075c4b; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #167962; outline-offset: 2px; }
+    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .5rem 1.4rem; padding-left: 1.2rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="context">NeurIPS 2026 ML Intern Reproduction Hackathon · Paper 2501.09345</p>
+    <h1>Rational Tuning Table 8</h1>
+    <p><strong>Falsified under the reconstructed protocol and the official hackathon criterion.</strong>
+      With 28–29 training examples per benchmark, the reported mean per-cascade AUC change of −4.29%
+      was −0.26% in the independent replay. Zero of the four designated benchmarks showed a significant RT advantage.</p>
+    <p><a href="https://github.com/KaiDecker/rational-tuning-table8/blob/main/submission/BEST_FALSIFICATION.md">Read the Best Falsification evidence</a></p>
+  </header>
+  <section aria-labelledby="comparison">
+    <h2 id="comparison">Paper and independent replay</h2>
+    <div class="results">
+      <table>
+        <thead><tr><th scope="col">Benchmark</th><th scope="col">Paper Δ AUC</th><th scope="col">Replay Δ AUC</th><th scope="col">Replay paired p</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">MMLU</th><td>−7.74%</td><td>−1.49%</td><td>0.599</td></tr>
+          <tr><th scope="row">MedMCQA</th><td>−4.72%</td><td>−0.89%</td><td>0.100</td></tr>
+          <tr><th scope="row">XSum</th><td>−5.06%</td><td>−1.95%</td><td>0.087</td></tr>
+          <tr><th scope="row">GSM8K</th><td>−4.21%</td><td>+3.00%</td><td>0.926</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Negative changes favor RT. Shared cost intervals retain 154 pairs and fixed endpoints cover all 156.
+      Across 312 additional comparisons, MedMCQA at seed 2029 favored RT (−1.67%, p = 0.0211 on shared costs).
+      The original training draw and full HEBO setup are unavailable.</p>
+  </section>
+  <section aria-labelledby="materials">
+    <h2 id="materials">Reproduction materials</h2>
+    <ul class="links">
+      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/tree/main/submission">Code, environments and checklist</a></li>
+      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/releases/tag/v1.0.0-reproduction">Archived data and run logs</a></li>
+      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/blob/main/work/table8_seed_results.md">All seed results</a></li>
+      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/tree/main/submission/trace">Redacted agent-session export</a></li>
+      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/tree/main/cascadelab">Run CascadeLab locally</a></li>
+      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/actions/runs/46405806701">CascadeLab Docker validation</a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
