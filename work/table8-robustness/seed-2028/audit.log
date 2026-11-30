@@ -1,0 +1,244 @@
+Optimization terminated successfully.
+         Current function value: 0.660252
+         Iterations 4
+Optimization terminated successfully.
+         Current function value: 0.645098
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.582114
+         Iterations 6
+Optimization terminated successfully.
+         Current function value: 0.624029
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.463762
+         Iterations 7
+Optimization terminated successfully.
+         Current function value: 0.571731
+         Iterations 6
+Optimization terminated successfully.
+         Current function value: 0.524168
+         Iterations 7
+Optimization terminated successfully.
+         Current function value: 0.503206
+         Iterations 6
+Optimization terminated successfully.
+         Current function value: 0.422316
+         Iterations 7
+Optimization terminated successfully.
+         Current function value: 0.321532
+         Iterations 7
+Optimization terminated successfully.
+         Current function value: 0.552493
+         Iterations 6
+Optimization terminated successfully.
+         Current function value: 0.561795
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.572386
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.566338
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.561232
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.576264
+         Iterations 6
+Optimization terminated successfully.
+         Current function value: 0.650117
+         Iterations 4
+Optimization terminated successfully.
+         Current function value: 0.515504
+         Iterations 6
+Optimization terminated successfully.
+         Current function value: 0.499717
+         Iterations 6
+Optimization terminated successfully.
+         Current function value: 0.494312
+         Iterations 6
+{
+  "author_commit": "0d9c8610de48960420ec2352855555a8c1e2c52f",
+  "niagara_commit": "8f7299a5aa9e4af44feaf780356b24c304011abc",
+  "original_manifest_files_verified": 348,
+  "optimization_budget": {
+    "rt_weight_searches": 2124,
+    "bo_weight_searches": 1539,
+    "bo_rounds": 5695,
+    "bo_candidate_evaluations": 22780
+  },
+  "benchmarks": {
+    "mmlu": {
+      "n_train": 29,
+      "n_test": 1531,
+      "draw_seed": 2028,
+      "cached_train_prompt_overlap_indices": [
+        51
+      ],
+      "selected_train_prompt_overlap_indices": [],
+      "selected_class_counts": {
+        "llama3.2-1b": {
+          "correct": 12,
+          "incorrect": 17
+        },
+        "llama3.2-3b": {
+          "correct": 17,
+          "incorrect": 12
+        },
+        "llama3.1-8b": {
+          "correct": 13,
+          "incorrect": 16
+        },
+        "llama3.1-70b": {
+          "correct": 18,
+          "incorrect": 11
+        },
+        "llama3.1-405b": {
+          "correct": 19,
+          "incorrect": 10
+        }
+      },
+      "train_cache_sha256": "16551f3a99b01032c7c10ee8aac72c43480a0341dac734ef76e0622c56261a53",
+      "test_cache_sha256": "a7e700e3c2ff34a76f1d74e1df6eee53006d5b3a9d16ccfc920980595b7ce09e",
+      "rt_vs_bo": {
+        "pairs": 25,
+        "exact_one_sided_p": 0.14361464977264404,
+        "excluded_cascades": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "fixed_endpoints": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.17016562819480896,
+        "excluded_cascades": []
+      }
+    },
+    "medmcqa": {
+      "n_train": 29,
+      "n_test": 1000,
+      "draw_seed": 2028,
+      "cached_train_prompt_overlap_indices": [],
+      "selected_train_prompt_overlap_indices": [],
+      "selected_class_counts": {
+        "llama3.2-1b": {
+          "correct": 16,
+          "incorrect": 13
+        },
+        "llama3.2-3b": {
+          "correct": 15,
+          "incorrect": 14
+        },
+        "llama3.1-8b": {
+          "correct": 15,
+          "incorrect": 14
+        },
+        "llama3.1-70b": {
+          "correct": 22,
+          "incorrect": 7
+        },
+        "llama3.1-405b": {
+          "correct": 25,
+          "incorrect": 4
+        }
+      },
+      "train_cache_sha256": "86b3a9966f40b89c9d1dd6cb0f85f1fe505641a9e7b9aae89192a32708cd7e9e",
+      "test_cache_sha256": "37efd0b3a617633c57306b36fc6eade981bf23412fab4a7bd86d9d3e039ef7e4",
+      "rt_vs_bo": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.2262362539768219,
+        "excluded_cascades": []
+      },
+      "fixed_endpoints": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.48008985817432404,
+        "excluded_cascades": []
+      }
+    },
+    "xsum": {
+      "n_train": 28,
+      "n_test": 1000,
+      "draw_seed": 2028,
+      "cached_train_prompt_overlap_indices": [],
+      "selected_train_prompt_overlap_indices": [],
+      "selected_class_counts": {
+        "llama3.2-1b": {
+          "correct": 8,
+          "incorrect": 20
+        },
+        "llama3.2-3b": {
+          "correct": 7,
+          "incorrect": 21
+        },
+        "llama3.1-8b": {
+          "correct": 15,
+          "incorrect": 13
+        },
+        "llama3.1-70b": {
+          "correct": 19,
+          "incorrect": 9
+        },
+        "llama3.1-405b": {
+          "correct": 21,
+          "incorrect": 7
+        }
+      },
+      "train_cache_sha256": "8f8837ff3d1656b5a403a7a0cc94e7ec117fcb4469028c6b102356c7a94b5442",
+      "test_cache_sha256": "9806de9aa7cc5dd59ebc06013caa41fa6511829e6cef8c4738af7f2bdd2eff96",
+      "rt_vs_bo": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.9684851467609406,
+        "excluded_cascades": []
+      },
+      "fixed_endpoints": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.9944773465394974,
+        "excluded_cascades": []
+      }
+    },
+    "gsm8k": {
+      "n_train": 27,
+      "n_test": 1000,
+      "draw_seed": 2028,
+      "cached_train_prompt_overlap_indices": [],
+      "selected_train_prompt_overlap_indices": [],
+      "selected_class_counts": {
+        "llama3.2-1b": {
+          "correct": 12,
+          "incorrect": 15
+        },
+        "llama3.2-3b": {
+          "correct": 17,
+          "incorrect": 10
+        },
+        "llama3.1-8b": {
+          "correct": 17,
+          "incorrect": 10
+        },
+        "llama3.1-70b": {
+          "correct": 21,
+          "incorrect": 6
+        },
+        "llama3.1-405b": {
+          "correct": 21,
+          "incorrect": 6
+        }
+      },
+      "train_cache_sha256": "be5047c99bb5282497fe3ee22d0be6e9e716c903611ec5ad47916e320b3bce48",
+      "test_cache_sha256": "aca3dcec13a85b56de8e10a5fcdd4fbe22dde7b1da69002008f6a0fff37271e4",
+      "rt_vs_bo": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.9999904632568359,
+        "excluded_cascades": []
+      },
+      "fixed_endpoints": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.9999698400497437,
+        "excluded_cascades": []
+      }
+    }
+  }
+}

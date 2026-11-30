@@ -1,0 +1,21 @@
+
+Compiled modules for significant speedup can not be used!
+http<local-path>
+
+To disable this warning:
+from pymoo.config import Config
+Config.warnings['not_compiled'] = False
+
+mmlu 0-1 HEBO 209.49s, 18 weights
+mmlu 1-2 HEBO 327.96s, 15 weights
+mmlu 0-3 HEBO 188.12s, 16 weights
+mmlu 2-3 HEBO 163.81s, 12 weights
+mmlu 0-2-3 HEBO 265.59s, 18 weights
+mmlu 0-1-2-3 HEBO 325.88s, 18 weights
+mmlu 1-4 HEBO 249.37s, 13 weights
+mmlu 3-4 HEBO 203.93s, 14 weights
+mmlu 0-2-4 HEBO 265.87s, 17 weights
+mmlu 1-2-4 HEBO 301.59s, 15 weights
+mmlu 2-3-4 HEBO 267.43s, 13 weights
+mmlu 0-1-3-4 HEBO 311.51s, 18 weights
+mmlu 1-2-3-4 HEBO 265.07s, 14 weights

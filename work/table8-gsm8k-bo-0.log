@@ -1,0 +1,2045 @@
+
+Compiled modules for significant speedup can not be used!
+http<local-path>
+
+To disable this warning:
+from pymoo.config import Config
+Config.warnings['not_compiled'] = False
+
+gsm8k 0-1 HEBO 229.02s, 18 weights
+gsm8k 1-2 HEBO 113.24s, 4 weights
+gsm8k 0-3 HEBO 250.88s, 16 weights
+gsm8k 2-3 HEBO 220.78s, 15 weights
+gsm8k 0-2-3 HEBO 332.56s, 17 weights
+gsm8k 0-1-2-3 HEBO 289.53s, 18 weights
+gsm8k 1-4 HEBO 143.39s, 10 weights
+gsm8k 3-4 HEBO 167.69s, 8 weights
+gsm8k 0-2-4 HEBO 354.72s, 17 weights
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, give up fitting GP
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+jitter = 1e-07
+jitter = 1e-06
+jitter = 9.999999999999999e-06
+jitter = 9.999999999999999e-05
+jitter = 0.001
+jitter = 0.01
+jitter = 0.1
+jitter = 1.0
+jitter = 10.0
+jitter is too large, output random predictions
+gsm8k 1-2-4 HEBO 77.90s, 4 weights
+gsm8k 2-3-4 HEBO 222.95s, 15 weights
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+gsm8k 0-1-3-4 HEBO 236.48s, 17 weights
+gsm8k 1-2-3-4 HEBO 82.79s, 5 weights

@@ -1,0 +1,23 @@
+
+Process started 2026-11-30T16:21:15.181758+08:00
+
+Compiled modules for significant speedup can not be used!
+http<local-path>
+
+To disable this warning:
+from pymoo.config import Config
+Config.warnings['not_compiled'] = False
+
+xsum 0-2 HEBO 104.06s, 16 weights
+xsum 0-1-2 HEBO 142.71s, 18 weights
+xsum 1-3 HEBO 123.99s, 14 weights
+xsum 0-1-3 HEBO 137.30s, 17 weights
+xsum 1-2-3 HEBO 132.75s, 14 weights
+xsum 0-4 HEBO 152.74s, 14 weights
+xsum 2-4 HEBO 122.03s, 13 weights
+xsum 0-1-4 HEBO 153.74s, 18 weights
+xsum 0-3-4 HEBO 254.16s, 15 weights
+xsum 1-3-4 HEBO 196.78s, 14 weights
+xsum 0-1-2-4 HEBO 186.24s, 17 weights
+xsum 0-2-3-4 HEBO 223.20s, 16 weights
+xsum 0-1-2-3-4 HEBO 280.29s, 17 weights

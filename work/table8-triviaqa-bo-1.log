@@ -1,0 +1,21 @@
+
+Compiled modules for significant speedup can not be used!
+http<local-path>
+
+To disable this warning:
+from pymoo.config import Config
+Config.warnings['not_compiled'] = False
+
+triviaqa 0-2 HEBO 201.45s, 18 weights
+triviaqa 0-1-2 HEBO 360.65s, 18 weights
+triviaqa 1-3 HEBO 221.71s, 17 weights
+triviaqa 0-1-3 HEBO 230.97s, 18 weights
+triviaqa 1-2-3 HEBO 295.73s, 19 weights
+triviaqa 0-4 HEBO 225.69s, 16 weights
+triviaqa 2-4 HEBO 275.37s, 16 weights
+triviaqa 0-1-4 HEBO 251.25s, 16 weights
+triviaqa 0-3-4 HEBO 277.72s, 17 weights
+triviaqa 1-3-4 HEBO 340.89s, 17 weights
+triviaqa 0-1-2-4 HEBO 329.02s, 17 weights
+triviaqa 0-2-3-4 HEBO 315.24s, 18 weights
+triviaqa 0-1-2-3-4 HEBO 198.30s, 18 weights

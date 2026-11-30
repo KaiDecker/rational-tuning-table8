@@ -1,0 +1,7 @@
+.venv*/
+__pycache__/
+author-repo/
+niagara/
+arrays.npz
+*.zip
+.env

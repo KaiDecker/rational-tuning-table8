@@ -1,0 +1,52 @@
+
+Process started 2026-11-30T17:05:24.985110+08:00
+
+Compiled modules for significant speedup can not be used!
+http<local-path>
+
+To disable this warning:
+from pymoo.config import Config
+Config.warnings['not_compiled'] = False
+
+gsm8k 0-2 HEBO 199.07s, 16 weights
+gsm8k 0-1-2 HEBO 217.06s, 18 weights
+gsm8k 1-3 HEBO 143.23s, 13 weights
+gsm8k 0-1-3 HEBO 220.72s, 18 weights
+jitter = 1e-07
+jitter = 1e-07
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+jitter = 1e-07
+jitter = 1e-06
+gsm8k 1-2-3 HEBO 248.64s, 14 weights
+gsm8k 0-4 HEBO 129.67s, 13 weights
+gsm8k 2-4 HEBO 163.73s, 13 weights
+gsm8k 0-1-4 HEBO 212.96s, 18 weights
+gsm8k 0-3-4 HEBO 152.64s, 16 weights
+gsm8k 1-3-4 HEBO 113.43s, 13 weights
+gsm8k 0-1-2-4 HEBO 193.93s, 18 weights
+gsm8k 0-2-3-4 HEBO 178.52s, 17 weights
+gsm8k 0-1-2-3-4 HEBO 130.53s, 18 weights

@@ -1,0 +1,4184 @@
+{
+  "sha256": "51aa947408bc2f6223d0bcbbab456722da125271d951125aead0c205b2d49a5c",
+  "source": "work\\author-repo\\experiments\\data\\cascade_comparison_records.pkl",
+  "benchmarks": {
+    "mmlu": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.2880205549618215,
+        "baseline_mean": 0.2880606455906367,
+        "mean_percent_change": -0.0009254504791615215,
+        "rt_wins": 15,
+        "ties": 0,
+        "p_greater": 0.299773707985878,
+        "p_two-sided": 0.599547415971756
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.2880205561000323,
+        "baseline_mean": 0.28806070110422,
+        "mean_percent_change": -0.0009495313202551767,
+        "rt_wins": 15,
+        "ties": 0,
+        "p_greater": 0.2911124974489212,
+        "p_two-sided": 0.5822249948978424
+      },
+      "max_auc_difference": 6.737374121768003e-06
+    },
+    "medmcqa": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.38106708417855895,
+        "baseline_mean": 0.3836971871071209,
+        "mean_percent_change": -0.77632744429371,
+        "rt_wins": 16,
+        "ties": 0,
+        "p_greater": 0.004691272974014282,
+        "p_two-sided": 0.009382545948028564
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.38106708857750543,
+        "baseline_mean": 0.38369859033744835,
+        "mean_percent_change": -0.7766948408568131,
+        "rt_wins": 16,
+        "ties": 0,
+        "p_greater": 0.004691272974014282,
+        "p_two-sided": 0.009382545948028564
+      },
+      "max_auc_difference": 2.5100833556057633e-05
+    },
+    "triviaqa": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.18197886172542876,
+        "baseline_mean": 0.18310982870756126,
+        "mean_percent_change": -0.7046963504965154,
+        "rt_wins": 16,
+        "ties": 0,
+        "p_greater": 0.0075660645961761475,
+        "p_two-sided": 0.015132129192352295
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.18197885914242656,
+        "baseline_mean": 0.1831107577605506,
+        "mean_percent_change": -0.7055392309122906,
+        "rt_wins": 16,
+        "ties": 0,
+        "p_greater": 0.0075660645961761475,
+        "p_two-sided": 0.015132129192352295
+      },
+      "max_auc_difference": 2.3334678580289037e-05
+    },
+    "xsum": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.4084794224786069,
+        "baseline_mean": 0.4135958634622006,
+        "mean_percent_change": -1.485427473348482,
+        "rt_wins": 24,
+        "ties": 0,
+        "p_greater": 8.195638656616211e-07,
+        "p_two-sided": 1.6391277313232422e-06
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.40847941067286997,
+        "baseline_mean": 0.4135958339861182,
+        "mean_percent_change": -1.485428909638841,
+        "rt_wins": 24,
+        "ties": 0,
+        "p_greater": 8.195638656616211e-07,
+        "p_two-sided": 1.6391277313232422e-06
+      },
+      "max_auc_difference": 1.5828120927818823e-06
+    },
+    "gsm8k": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.15898140257929033,
+        "baseline_mean": 0.16277267165369805,
+        "mean_percent_change": -2.482322658704223,
+        "rt_wins": 17,
+        "ties": 0,
+        "p_greater": 0.0003727227449417114,
+        "p_two-sided": 0.0007454454898834229
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.15898138600878514,
+        "baseline_mean": 0.16277276974660518,
+        "mean_percent_change": -2.482382072405076,
+        "rt_wins": 17,
+        "ties": 0,
+        "p_greater": 0.0003727227449417114,
+        "p_two-sided": 0.0007454454898834229
+      },
+      "max_auc_difference": 2.4864690259945865e-06
+    },
+    "truthfulqa": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.43652216808990996,
+        "baseline_mean": 0.4378327918302608,
+        "mean_percent_change": -0.28810069906814256,
+        "rt_wins": 17,
+        "ties": 0,
+        "p_greater": 0.01359790563583374,
+        "p_two-sided": 0.02719581127166748
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.4365221727894892,
+        "baseline_mean": 0.437833836316479,
+        "mean_percent_change": -0.28837068362595225,
+        "rt_wins": 17,
+        "ties": 0,
+        "p_greater": 0.01359790563583374,
+        "p_two-sided": 0.02719581127166748
+      },
+      "max_auc_difference": 1.5640544941075696e-05
+    }
+  },
+  "pairs": [
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        1
+      ],
+      "stored_auc": [
+        0.5000042130245006,
+        0.5003294229710693
+      ],
+      "recomputed": {
+        "bounds": [
+          19.24294141412763,
+          36.497820654865855
+        ],
+        "auc": {
+          "continuous_optimization": 0.5000042618261604,
+          "gridsearch": 0.5003294237923495
+        },
+        "distinct_costs": {
+          "continuous_optimization": 24,
+          "gridsearch": 37
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.4342121127831854,
+        0.43456213702160706
+      ],
+      "recomputed": {
+        "bounds": [
+          19.24294141412763,
+          65.47950430915873
+        ],
+        "auc": {
+          "continuous_optimization": 0.4342121213782718,
+          "gridsearch": 0.4345620713554993
+        },
+        "distinct_costs": {
+          "continuous_optimization": 33,
+          "gridsearch": 89
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.30687820423712464,
+        0.3059132939289344
+      ],
+      "recomputed": {
+        "bounds": [
+          19.24294141412763,
+          196.82547013367537
+        ],
+        "auc": {
+          "continuous_optimization": 0.30687817528400385,
+          "gridsearch": 0.30591361731373823
+        },
+        "distinct_costs": {
+          "continuous_optimization": 38,
+          "gridsearch": 289
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.23683482249963106,
+        0.2338422596811811
+      ],
+      "recomputed": {
+        "bounds": [
+          19.24294141412763,
+          404.63423316343574
+        ],
+        "auc": {
+          "continuous_optimization": 0.23683483569055297,
+          "gridsearch": 0.23384251395195377
+        },
+        "distinct_costs": {
+          "continuous_optimization": 49,
+          "gridsearch": 350
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.2625247071995561,
+        0.26169602679358805
+      ],
+      "recomputed": {
+        "bounds": [
+          19.24294141412763,
+          486.44486712876204
+        ],
+        "auc": {
+          "continuous_optimization": 0.2625247077087047,
+          "gridsearch": 0.26169674700888246
+        },
+        "distinct_costs": {
+          "continuous_optimization": 46,
+          "gridsearch": 310
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.3032870518944354,
+        0.30396386205529846
+      ],
+      "recomputed": {
+        "bounds": [
+          19.24294141412763,
+          194.7050576353446
+        ],
+        "auc": {
+          "continuous_optimization": 0.30328699873858034,
+          "gridsearch": 0.303963858075881
+        },
+        "distinct_costs": {
+          "continuous_optimization": 30,
+          "gridsearch": 153
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.2285862296638307,
+        0.22820776313949032
+      ],
+      "recomputed": {
+        "bounds": [
+          19.24294141412763,
+          410.7661542150233
+        ],
+        "auc": {
+          "continuous_optimization": 0.22858622714233626,
+          "gridsearch": 0.22820102576536855
+        },
+        "distinct_costs": {
+          "continuous_optimization": 51,
+          "gridsearch": 221
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.2706767415549223,
+        0.27200036138761574
+      ],
+      "recomputed": {
+        "bounds": [
+          19.24294141412763,
+          561.2587096798967
+        ],
+        "auc": {
+          "continuous_optimization": 0.270676737001507,
+          "gridsearch": 0.2720006890740908
+        },
+        "distinct_costs": {
+          "continuous_optimization": 38,
+          "gridsearch": 166
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        2
+      ],
+      "stored_auc": [
+        0.47169265946688954,
+        0.47170860280796556
+      ],
+      "recomputed": {
+        "bounds": [
+          19.34401476816381,
+          54.03404758014316
+        ],
+        "auc": {
+          "continuous_optimization": 0.47169265220427026,
+          "gridsearch": 0.4717086019367847
+        },
+        "distinct_costs": {
+          "continuous_optimization": 19,
+          "gridsearch": 36
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.3065711682464365,
+        0.3076866498459615
+      ],
+      "recomputed": {
+        "bounds": [
+          19.34401476816381,
+          181.06909295845787
+        ],
+        "auc": {
+          "continuous_optimization": 0.30657112899722033,
+          "gridsearch": 0.30768665989614896
+        },
+        "distinct_costs": {
+          "continuous_optimization": 34,
+          "gridsearch": 123
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.22392875240077315,
+        0.22289101852397886
+      ],
+      "recomputed": {
+        "bounds": [
+          19.34401476816381,
+          438.05426182432217
+        ],
+        "auc": {
+          "continuous_optimization": 0.22392871499195358,
+          "gridsearch": 0.2228909936379711
+        },
+        "distinct_costs": {
+          "continuous_optimization": 71,
+          "gridsearch": 153
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.2558705164964675,
+        0.25730674508703233
+      ],
+      "recomputed": {
+        "bounds": [
+          19.34401476816381,
+          497.3960421696437
+        ],
+        "auc": {
+          "continuous_optimization": 0.2558705223057268,
+          "gridsearch": 0.2573067003396502
+        },
+        "distinct_costs": {
+          "continuous_optimization": 32,
+          "gridsearch": 132
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        3
+      ],
+      "stored_auc": [
+        0.3644375147134403,
+        0.36467869377621687
+      ],
+      "recomputed": {
+        "bounds": [
+          20.043167697756065,
+          185.3524129454372
+        ],
+        "auc": {
+          "continuous_optimization": 0.36443751745803554,
+          "gridsearch": 0.3646786471910891
+        },
+        "distinct_costs": {
+          "continuous_optimization": 21,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.24871111543108004,
+        0.25033611117445154
+      ],
+      "recomputed": {
+        "bounds": [
+          20.043167697756065,
+          411.878968890694
+        ],
+        "auc": {
+          "continuous_optimization": 0.24871110143793332,
+          "gridsearch": 0.2503361017904422
+        },
+        "distinct_costs": {
+          "continuous_optimization": 27,
+          "gridsearch": 73
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        0,
+        4
+      ],
+      "stored_auc": [
+        0.342930551711246,
+        0.3433406511656779
+      ],
+      "recomputed": {
+        "bounds": [
+          22.14376169228072,
+          573.1745791845514
+        ],
+        "auc": {
+          "continuous_optimization": 0.3429305225290126,
+          "gridsearch": 0.3433406446042065
+        },
+        "distinct_costs": {
+          "continuous_optimization": 21,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.38946516311788293,
+        0.3897655164278274
+      ],
+      "recomputed": {
+        "bounds": [
+          19.318877063227596,
+          48.20210003494084
+        ],
+        "auc": {
+          "continuous_optimization": 0.38946516262727565,
+          "gridsearch": 0.389765504642895
+        },
+        "distinct_costs": {
+          "continuous_optimization": 15,
+          "gridsearch": 27
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.28059964643117874,
+        0.28163171800706266
+      ],
+      "recomputed": {
+        "bounds": [
+          19.318877063227596,
+          179.47343654608582
+        ],
+        "auc": {
+          "continuous_optimization": 0.2805996480098601,
+          "gridsearch": 0.28163182241767815
+        },
+        "distinct_costs": {
+          "continuous_optimization": 36,
+          "gridsearch": 160
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.21780546710647486,
+        0.21744997611154337
+      ],
+      "recomputed": {
+        "bounds": [
+          19.318877063227596,
+          399.4356362584531
+        ],
+        "auc": {
+          "continuous_optimization": 0.21780546405134055,
+          "gridsearch": 0.21745611881346727
+        },
+        "distinct_costs": {
+          "continuous_optimization": 29,
+          "gridsearch": 217
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.24987791528103764,
+        0.2480497464877306
+      ],
+      "recomputed": {
+        "bounds": [
+          19.318877063227596,
+          470.4057047877504
+        ],
+        "auc": {
+          "continuous_optimization": 0.24987790440861868,
+          "gridsearch": 0.24805029908035522
+        },
+        "distinct_costs": {
+          "continuous_optimization": 28,
+          "gridsearch": 166
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.2775798892302449,
+        0.27737298971685986
+      ],
+      "recomputed": {
+        "bounds": [
+          19.93063587662082,
+          178.7130354984575
+        ],
+        "auc": {
+          "continuous_optimization": 0.27757980690617984,
+          "gridsearch": 0.27737298755092604
+        },
+        "distinct_costs": {
+          "continuous_optimization": 19,
+          "gridsearch": 38
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.20547632770560387,
+        0.20611032158611609
+      ],
+      "recomputed": {
+        "bounds": [
+          20.30574194707165,
+          443.72547427196963
+        ],
+        "auc": {
+          "continuous_optimization": 0.20547638074047242,
+          "gridsearch": 0.20611033676335186
+        },
+        "distinct_costs": {
+          "continuous_optimization": 53,
+          "gridsearch": 108
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.26219311363916387,
+        0.26182846436577467
+      ],
+      "recomputed": {
+        "bounds": [
+          21.76865562182989,
+          525.9112143077467
+        ],
+        "auc": {
+          "continuous_optimization": 0.26219311558687824,
+          "gridsearch": 0.26182846178967994
+        },
+        "distinct_costs": {
+          "continuous_optimization": 20,
+          "gridsearch": 36
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.2573264352778103,
+        0.2572132919311879
+      ],
+      "recomputed": {
+        "bounds": [
+          39.61114446870064,
+          163.84627500201577
+        ],
+        "auc": {
+          "continuous_optimization": 0.25732643936056154,
+          "gridsearch": 0.25721324510834065
+        },
+        "distinct_costs": {
+          "continuous_optimization": 22,
+          "gridsearch": 29
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.19628307758704155,
+        0.19719666240144496
+      ],
+      "recomputed": {
+        "bounds": [
+          39.98625053915147,
+          421.80671965105216
+        ],
+        "auc": {
+          "continuous_optimization": 0.19628332794052156,
+          "gridsearch": 0.19719666564190091
+        },
+        "distinct_costs": {
+          "continuous_optimization": 46,
+          "gridsearch": 60
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.23341005088101363,
+        0.23301529070885407
+      ],
+      "recomputed": {
+        "bounds": [
+          42.236886961856456,
+          482.23630760068113
+        ],
+        "auc": {
+          "continuous_optimization": 0.2334100046506825,
+          "gridsearch": 0.23301526898209937
+        },
+        "distinct_costs": {
+          "continuous_optimization": 19,
+          "gridsearch": 30
+        }
+      }
+    },
+    {
+      "benchmark": "mmlu",
+      "cascade": [
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.1613709814263884,
+        0.1614792082520835
+      ],
+      "recomputed": {
+        "bounds": [
+          177.912809214829,
+          389.0975268786468
+        ],
+        "auc": {
+          "continuous_optimization": 0.16137097962417904,
+          "gridsearch": 0.16147922218496832
+        },
+        "distinct_costs": {
+          "continuous_optimization": 11,
+          "gridsearch": 17
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        1
+      ],
+      "stored_auc": [
+        0.5604800199980229,
+        0.5597099275038668
+      ],
+      "recomputed": {
+        "bounds": [
+          16.921819599999996,
+          33.25507719999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.560480021994135,
+          "gridsearch": 0.5597099234321828
+        },
+        "distinct_costs": {
+          "continuous_optimization": 20,
+          "gridsearch": 39
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.5130869859096077,
+        0.5145187565227916
+      ],
+      "recomputed": {
+        "bounds": [
+          16.921819599999996,
+          55.8414214
+        ],
+        "auc": {
+          "continuous_optimization": 0.5130870009270974,
+          "gridsearch": 0.5145187249551972
+        },
+        "distinct_costs": {
+          "continuous_optimization": 25,
+          "gridsearch": 94
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.38643083653290056,
+        0.39177773321209597
+      ],
+      "recomputed": {
+        "bounds": [
+          16.921819599999996,
+          179.59864510000008
+        ],
+        "auc": {
+          "continuous_optimization": 0.3864307648818577,
+          "gridsearch": 0.391802834045652
+        },
+        "distinct_costs": {
+          "continuous_optimization": 31,
+          "gridsearch": 287
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3142675579756312,
+        0.32752998723173055
+      ],
+      "recomputed": {
+        "bounds": [
+          16.921819599999996,
+          425.148346
+        ],
+        "auc": {
+          "continuous_optimization": 0.3142675989463515,
+          "gridsearch": 0.32753529471278375
+        },
+        "distinct_costs": {
+          "continuous_optimization": 44,
+          "gridsearch": 413
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.3724177232879098,
+        0.37263082214693943
+      ],
+      "recomputed": {
+        "bounds": [
+          16.921819599999996,
+          441.37102300000004
+        ],
+        "auc": {
+          "continuous_optimization": 0.3724177238437272,
+          "gridsearch": 0.3726311269863488
+        },
+        "distinct_costs": {
+          "continuous_optimization": 37,
+          "gridsearch": 324
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.38185176614237704,
+        0.3822643066578
+      ],
+      "recomputed": {
+        "bounds": [
+          16.921819599999996,
+          164.8312792
+        ],
+        "auc": {
+          "continuous_optimization": 0.3818517673509547,
+          "gridsearch": 0.38226436269793485
+        },
+        "distinct_costs": {
+          "continuous_optimization": 35,
+          "gridsearch": 151
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3124728283957042,
+        0.31620164305628096
+      ],
+      "recomputed": {
+        "bounds": [
+          16.921819599999996,
+          404.65351600000014
+        ],
+        "auc": {
+          "continuous_optimization": 0.31247283433724343,
+          "gridsearch": 0.3162017627272321
+        },
+        "distinct_costs": {
+          "continuous_optimization": 34,
+          "gridsearch": 223
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.35619327539360524,
+        0.35845097110026414
+      ],
+      "recomputed": {
+        "bounds": [
+          16.921819599999996,
+          446.5758256000001
+        ],
+        "auc": {
+          "continuous_optimization": 0.35619330403021515,
+          "gridsearch": 0.3584509997667751
+        },
+        "distinct_costs": {
+          "continuous_optimization": 33,
+          "gridsearch": 147
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        2
+      ],
+      "stored_auc": [
+        0.5838750832890394,
+        0.5838261673084404
+      ],
+      "recomputed": {
+        "bounds": [
+          16.973024199999994,
+          47.72393259999998
+        ],
+        "auc": {
+          "continuous_optimization": 0.5838750833233978,
+          "gridsearch": 0.5838261589403974
+        },
+        "distinct_costs": {
+          "continuous_optimization": 22,
+          "gridsearch": 37
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.4113310787060527,
+        0.41221664126045343
+      ],
+      "recomputed": {
+        "bounds": [
+          16.973024199999994,
+          170.96475460000005
+        ],
+        "auc": {
+          "continuous_optimization": 0.4113310819178667,
+          "gridsearch": 0.4122166744646828
+        },
+        "distinct_costs": {
+          "continuous_optimization": 33,
+          "gridsearch": 118
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.32861890413213035,
+        0.331887978445335
+      ],
+      "recomputed": {
+        "bounds": [
+          16.973024199999994,
+          415.91660920000004
+        ],
+        "auc": {
+          "continuous_optimization": 0.3286188977160423,
+          "gridsearch": 0.33188797261673747
+        },
+        "distinct_costs": {
+          "continuous_optimization": 33,
+          "gridsearch": 183
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.3788537366074657,
+        0.38371400087184393
+      ],
+      "recomputed": {
+        "bounds": [
+          16.973024199999994,
+          425.0043046
+        ],
+        "auc": {
+          "continuous_optimization": 0.378853745727398,
+          "gridsearch": 0.3837139863575965
+        },
+        "distinct_costs": {
+          "continuous_optimization": 32,
+          "gridsearch": 137
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        3
+      ],
+      "stored_auc": [
+        0.4535897699508401,
+        0.4533707062290173
+      ],
+      "recomputed": {
+        "bounds": [
+          17.326714299999995,
+          165.97621420000002
+        ],
+        "auc": {
+          "continuous_optimization": 0.4535897720045484,
+          "gridsearch": 0.4533706472281549
+        },
+        "distinct_costs": {
+          "continuous_optimization": 19,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3366324894009147,
+        0.34782870157964896
+      ],
+      "recomputed": {
+        "bounds": [
+          17.326714299999995,
+          401.24348980000013
+        ],
+        "auc": {
+          "continuous_optimization": 0.33663245191405394,
+          "gridsearch": 0.34782871007117533
+        },
+        "distinct_costs": {
+          "continuous_optimization": 26,
+          "gridsearch": 75
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        0,
+        4
+      ],
+      "stored_auc": [
+        0.4338762535924735,
+        0.43364733865608185
+      ],
+      "recomputed": {
+        "bounds": [
+          18.389706999999994,
+          511.3983130000002
+        ],
+        "auc": {
+          "continuous_optimization": 0.4338762680437647,
+          "gridsearch": 0.43364733059548255
+        },
+        "distinct_costs": {
+          "continuous_optimization": 20,
+          "gridsearch": 39
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.474894313106227,
+        0.4752364003774662
+      ],
+      "recomputed": {
+        "bounds": [
+          17.4162624,
+          39.240582599999996
+        ],
+        "auc": {
+          "continuous_optimization": 0.4748943130284773,
+          "gridsearch": 0.47523639191290823
+        },
+        "distinct_costs": {
+          "continuous_optimization": 12,
+          "gridsearch": 19
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.3615582552815517,
+        0.36885186402913506
+      ],
+      "recomputed": {
+        "bounds": [
+          20.6584692,
+          163.30148250000005
+        ],
+        "auc": {
+          "continuous_optimization": 0.36155825643266887,
+          "gridsearch": 0.3688547834444317
+        },
+        "distinct_costs": {
+          "continuous_optimization": 16,
+          "gridsearch": 139
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.30103053475880603,
+        0.31417482475844916
+      ],
+      "recomputed": {
+        "bounds": [
+          21.3497769,
+          410.5554699
+        ],
+        "auc": {
+          "continuous_optimization": 0.3010305331438398,
+          "gridsearch": 0.3141762118287972
+        },
+        "distinct_costs": {
+          "continuous_optimization": 38,
+          "gridsearch": 243
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.3644862561594966,
+        0.3630109701974009
+      ],
+      "recomputed": {
+        "bounds": [
+          17.4162624,
+          425.7825221999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.3644863598444832,
+          "gridsearch": 0.36301101996331
+        },
+        "distinct_costs": {
+          "continuous_optimization": 23,
+          "gridsearch": 128
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.3554704636267675,
+        0.3542651827685753
+      ],
+      "recomputed": {
+        "bounds": [
+          19.302609600000004,
+          149.57969939999998
+        ],
+        "auc": {
+          "continuous_optimization": 0.3554704629437303,
+          "gridsearch": 0.3542651515151516
+        },
+        "distinct_costs": {
+          "continuous_optimization": 15,
+          "gridsearch": 30
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.2985364234851692,
+        0.30209711642573955
+      ],
+      "recomputed": {
+        "bounds": [
+          20.8211166,
+          389.95881569999995
+        ],
+        "auc": {
+          "continuous_optimization": 0.2985364253326662,
+          "gridsearch": 0.3020970620990145
+        },
+        "distinct_costs": {
+          "continuous_optimization": 23,
+          "gridsearch": 85
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.3445571780734572,
+        0.34430087045007374
+      ],
+      "recomputed": {
+        "bounds": [
+          24.971904000000002,
+          430.91944199999995
+        ],
+        "auc": {
+          "continuous_optimization": 0.3445571784823655,
+          "gridsearch": 0.3443023690773067
+        },
+        "distinct_costs": {
+          "continuous_optimization": 16,
+          "gridsearch": 29
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.36223501973642924,
+        0.36170243017071546
+      ],
+      "recomputed": {
+        "bounds": [
+          36.2189715,
+          155.10820380000004
+        ],
+        "auc": {
+          "continuous_optimization": 0.362235019855441,
+          "gridsearch": 0.36170242656449564
+        },
+        "distinct_costs": {
+          "continuous_optimization": 16,
+          "gridsearch": 30
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.30351675032028436,
+        0.3059643702331386
+      ],
+      "recomputed": {
+        "bounds": [
+          36.725140499999995,
+          406.82464889999994
+        ],
+        "auc": {
+          "continuous_optimization": 0.3035167612318128,
+          "gridsearch": 0.3059642688922848
+        },
+        "distinct_costs": {
+          "continuous_optimization": 23,
+          "gridsearch": 84
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.3586286060435475,
+        0.3582323653237749
+      ],
+      "recomputed": {
+        "bounds": [
+          41.533935,
+          407.49412199999995
+        ],
+        "auc": {
+          "continuous_optimization": 0.3586286050919522,
+          "gridsearch": 0.3582323651452282
+        },
+        "distinct_costs": {
+          "continuous_optimization": 13,
+          "gridsearch": 31
+        }
+      }
+    },
+    {
+      "benchmark": "medmcqa",
+      "cascade": [
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.2588520787361208,
+        0.2587147882680828
+      ],
+      "recomputed": {
+        "bounds": [
+          172.08486,
+          387.71285399999994
+        ],
+        "auc": {
+          "continuous_optimization": 0.25885207066905,
+          "gridsearch": 0.2587147887323944
+        },
+        "distinct_costs": {
+          "continuous_optimization": 10,
+          "gridsearch": 12
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        1
+      ],
+      "stored_auc": [
+        0.4938541387111596,
+        0.49399483235348596
+      ],
+      "recomputed": {
+        "bounds": [
+          8.664375599999996,
+          16.898766399999996
+        ],
+        "auc": {
+          "continuous_optimization": 0.49385419957352716,
+          "gridsearch": 0.49399486652977426
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.34663301007762515,
+        0.34768957793825994
+      ],
+      "recomputed": {
+        "bounds": [
+          8.664375599999996,
+          32.0757692
+        ],
+        "auc": {
+          "continuous_optimization": 0.3466330759913517,
+          "gridsearch": 0.34768954882720016
+        },
+        "distinct_costs": {
+          "continuous_optimization": 31,
+          "gridsearch": 130
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.15786373871866777,
+        0.15957569689198214
+      ],
+      "recomputed": {
+        "bounds": [
+          8.664375599999996,
+          105.48865259999998
+        ],
+        "auc": {
+          "continuous_optimization": 0.15786372487358977,
+          "gridsearch": 0.15957570212169
+        },
+        "distinct_costs": {
+          "continuous_optimization": 59,
+          "gridsearch": 229
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.1056159986581463,
+        0.1070173071384597
+      ],
+      "recomputed": {
+        "bounds": [
+          8.664375599999996,
+          208.90472759999994
+        ],
+        "auc": {
+          "continuous_optimization": 0.10561597512879047,
+          "gridsearch": 0.10704064181703998
+        },
+        "distinct_costs": {
+          "continuous_optimization": 85,
+          "gridsearch": 294
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.10742712611903882,
+        0.1105825867661876
+      ],
+      "recomputed": {
+        "bounds": [
+          8.664375599999996,
+          286.5527658
+        ],
+        "auc": {
+          "continuous_optimization": 0.10742708521664318,
+          "gridsearch": 0.1105827443675623
+        },
+        "distinct_costs": {
+          "continuous_optimization": 43,
+          "gridsearch": 261
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.20093737750433083,
+        0.20188379482471563
+      ],
+      "recomputed": {
+        "bounds": [
+          8.664375599999996,
+          89.54509870000003
+        ],
+        "auc": {
+          "continuous_optimization": 0.20093734778550848,
+          "gridsearch": 0.20188375329139457
+        },
+        "distinct_costs": {
+          "continuous_optimization": 36,
+          "gridsearch": 101
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.15629762396508784,
+        0.1592630129071022
+      ],
+      "recomputed": {
+        "bounds": [
+          8.664375599999996,
+          129.00534260000003
+        ],
+        "auc": {
+          "continuous_optimization": 0.15629761659663727,
+          "gridsearch": 0.15926296342741403
+        },
+        "distinct_costs": {
+          "continuous_optimization": 43,
+          "gridsearch": 134
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.16326673820850757,
+        0.16772849342214524
+      ],
+      "recomputed": {
+        "bounds": [
+          8.664375599999996,
+          271.56419140000014
+        ],
+        "auc": {
+          "continuous_optimization": 0.1632667289003891,
+          "gridsearch": 0.16772844869562661
+        },
+        "distinct_costs": {
+          "continuous_optimization": 32,
+          "gridsearch": 98
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        2
+      ],
+      "stored_auc": [
+        0.4126189792511783,
+        0.4122079345680225
+      ],
+      "recomputed": {
+        "bounds": [
+          8.820536399999996,
+          25.504961599999998
+        ],
+        "auc": {
+          "continuous_optimization": 0.41261897546922327,
+          "gridsearch": 0.4122079055441478
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.15703116676256923,
+        0.15894589283646188
+      ],
+      "recomputed": {
+        "bounds": [
+          8.820536399999996,
+          98.82193600000002
+        ],
+        "auc": {
+          "continuous_optimization": 0.15703115579230437,
+          "gridsearch": 0.15894584921432708
+        },
+        "distinct_costs": {
+          "continuous_optimization": 42,
+          "gridsearch": 87
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.10247318425270957,
+        0.10491947620284836
+      ],
+      "recomputed": {
+        "bounds": [
+          8.820536399999996,
+          204.27392509999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.10247317790137479,
+          "gridsearch": 0.10491938225448635
+        },
+        "distinct_costs": {
+          "continuous_optimization": 61,
+          "gridsearch": 142
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.10428657307237199,
+        0.10821048861624016
+      ],
+      "recomputed": {
+        "bounds": [
+          8.820536399999996,
+          282.17800000000005
+        ],
+        "auc": {
+          "continuous_optimization": 0.1042865016500067,
+          "gridsearch": 0.10821048945434372
+        },
+        "distinct_costs": {
+          "continuous_optimization": 39,
+          "gridsearch": 82
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        3
+      ],
+      "stored_auc": [
+        0.340947687979412,
+        0.34085112843009224
+      ],
+      "recomputed": {
+        "bounds": [
+          9.884323799999997,
+          84.1314672
+        ],
+        "auc": {
+          "continuous_optimization": 0.34094769096852623,
+          "gridsearch": 0.34085112936344975
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.2319098173430192,
+        0.23956334079088204
+      ],
+      "recomputed": {
+        "bounds": [
+          9.884323799999997,
+          131.505675
+        ],
+        "auc": {
+          "continuous_optimization": 0.23190981057894008,
+          "gridsearch": 0.23956337830548627
+        },
+        "distinct_costs": {
+          "continuous_optimization": 23,
+          "gridsearch": 84
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        0,
+        4
+      ],
+      "stored_auc": [
+        0.33185750837107586,
+        0.33171558844590454
+      ],
+      "recomputed": {
+        "bounds": [
+          13.322249999999999,
+          273.5994
+        ],
+        "auc": {
+          "continuous_optimization": 0.33185754620123203,
+          "gridsearch": 0.33171560574948666
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.26289819954171545,
+        0.26336463747400785
+      ],
+      "recomputed": {
+        "bounds": [
+          8.5912384,
+          23.768241200000002
+        ],
+        "auc": {
+          "continuous_optimization": 0.2628981995055359,
+          "gridsearch": 0.2633656884875847
+        },
+        "distinct_costs": {
+          "continuous_optimization": 19,
+          "gridsearch": 37
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.12514013715501016,
+        0.12502650750376287
+      ],
+      "recomputed": {
+        "bounds": [
+          8.667467499999999,
+          97.79095740000001
+        ],
+        "auc": {
+          "continuous_optimization": 0.12514013387550565,
+          "gridsearch": 0.12502649310751462
+        },
+        "distinct_costs": {
+          "continuous_optimization": 47,
+          "gridsearch": 162
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.088099331452267,
+        0.08693322371448409
+      ],
+      "recomputed": {
+        "bounds": [
+          8.667467499999999,
+          202.00870740000002
+        ],
+        "auc": {
+          "continuous_optimization": 0.08809930862998118,
+          "gridsearch": 0.08693324512319942
+        },
+        "distinct_costs": {
+          "continuous_optimization": 65,
+          "gridsearch": 224
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.09402280656487494,
+        0.09461694369304574
+      ],
+      "recomputed": {
+        "bounds": [
+          8.8584634,
+          280.3830378000001
+        ],
+        "auc": {
+          "continuous_optimization": 0.09402280407227272,
+          "gridsearch": 0.09461695397394573
+        },
+        "distinct_costs": {
+          "continuous_optimization": 49,
+          "gridsearch": 192
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.16358211346763563,
+        0.16285313049444805
+      ],
+      "recomputed": {
+        "bounds": [
+          9.064032800000001,
+          81.71036509999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.16358214025290344,
+          "gridsearch": 0.1628530954879329
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.1222165754522131,
+        0.12271374058541151
+      ],
+      "recomputed": {
+        "bounds": [
+          9.331257800000001,
+          131.2952168
+        ],
+        "auc": {
+          "continuous_optimization": 0.12221657432529123,
+          "gridsearch": 0.12271366891386334
+        },
+        "distinct_costs": {
+          "continuous_optimization": 24,
+          "gridsearch": 71
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.1499956517221156,
+        0.15008081993773892
+      ],
+      "recomputed": {
+        "bounds": [
+          10.592000000000002,
+          265.25742500000007
+        ],
+        "auc": {
+          "continuous_optimization": 0.1499956501001621,
+          "gridsearch": 0.1500807974816369
+        },
+        "distinct_costs": {
+          "continuous_optimization": 14,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.09732313213424681,
+        0.09694288754217817
+      ],
+      "recomputed": {
+        "bounds": [
+          17.434716399999992,
+          92.82529629999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.09732313341493265,
+          "gridsearch": 0.09694287158746207
+        },
+        "distinct_costs": {
+          "continuous_optimization": 28,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.07235080630921076,
+        0.07197851275038958
+      ],
+      "recomputed": {
+        "bounds": [
+          17.434716399999992,
+          197.31027130000004
+        ],
+        "auc": {
+          "continuous_optimization": 0.07235080823902831,
+          "gridsearch": 0.07197851117761862
+        },
+        "distinct_costs": {
+          "continuous_optimization": 69,
+          "gridsearch": 87
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.08265313213967884,
+        0.08241104423968182
+      ],
+      "recomputed": {
+        "bounds": [
+          18.1987,
+          282.484225
+        ],
+        "auc": {
+          "continuous_optimization": 0.08265312319706757,
+          "gridsearch": 0.08241102123356928
+        },
+        "distinct_costs": {
+          "continuous_optimization": 23,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "triviaqa",
+      "cascade": [
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.06014784992727962,
+        0.05978494632865372
+      ],
+      "recomputed": {
+        "bounds": [
+          77.83245,
+          127.53630000000001
+        ],
+        "auc": {
+          "continuous_optimization": 0.06014784946236561,
+          "gridsearch": 0.05978494623655917
+        },
+        "distinct_costs": {
+          "continuous_optimization": 8,
+          "gridsearch": 15
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        1
+      ],
+      "stored_auc": [
+        0.8239328645967652,
+        0.8243140617048714
+      ],
+      "recomputed": {
+        "bounds": [
+          67.77948599999998,
+          131.51254200000008
+        ],
+        "auc": {
+          "continuous_optimization": 0.8239328645833334,
+          "gridsearch": 0.8243140625
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 39
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.6788271070208465,
+        0.6827816970834103
+      ],
+      "recomputed": {
+        "bounds": [
+          67.77948599999998,
+          263.48681580000004
+        ],
+        "auc": {
+          "continuous_optimization": 0.6788271035919904,
+          "gridsearch": 0.6827811473058072
+        },
+        "distinct_costs": {
+          "continuous_optimization": 21,
+          "gridsearch": 248
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.3863488985966016,
+        0.39544691804354726
+      ],
+      "recomputed": {
+        "bounds": [
+          67.77948599999998,
+          852.2965437000003
+        ],
+        "auc": {
+          "continuous_optimization": 0.3863488502091668,
+          "gridsearch": 0.3954465005675937
+        },
+        "distinct_costs": {
+          "continuous_optimization": 36,
+          "gridsearch": 347
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.30212259334844704,
+        0.3167643612379266
+      ],
+      "recomputed": {
+        "bounds": [
+          67.77948599999998,
+          1291.2272667
+        ],
+        "auc": {
+          "continuous_optimization": 0.30212263559513153,
+          "gridsearch": 0.31676498639836886
+        },
+        "distinct_costs": {
+          "continuous_optimization": 44,
+          "gridsearch": 380
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.33820908406524164,
+        0.3523323049006454
+      ],
+      "recomputed": {
+        "bounds": [
+          67.77948599999998,
+          1960.4055917999997
+        ],
+        "auc": {
+          "continuous_optimization": 0.3382090775628586,
+          "gridsearch": 0.3523318342537258
+        },
+        "distinct_costs": {
+          "continuous_optimization": 38,
+          "gridsearch": 334
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.4963956489906265,
+        0.4974236403104735
+      ],
+      "recomputed": {
+        "bounds": [
+          67.77948599999998,
+          737.1975413999997
+        ],
+        "auc": {
+          "continuous_optimization": 0.4963956447254673,
+          "gridsearch": 0.4974220860641132
+        },
+        "distinct_costs": {
+          "continuous_optimization": 27,
+          "gridsearch": 237
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3598801692635003,
+        0.3715896247349032
+      ],
+      "recomputed": {
+        "bounds": [
+          67.77948599999998,
+          1178.2284113999997
+        ],
+        "auc": {
+          "continuous_optimization": 0.35988013702890237,
+          "gridsearch": 0.371591207546996
+        },
+        "distinct_costs": {
+          "continuous_optimization": 38,
+          "gridsearch": 244
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.4738069152827673,
+        0.4770068440099491
+      ],
+      "recomputed": {
+        "bounds": [
+          67.77948599999998,
+          2131.8483149999997
+        ],
+        "auc": {
+          "continuous_optimization": 0.4738069289842157,
+          "gridsearch": 0.47700692557389524
+        },
+        "distinct_costs": {
+          "continuous_optimization": 31,
+          "gridsearch": 197
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        2
+      ],
+      "stored_auc": [
+        0.6983434442558638,
+        0.6988507680752397
+      ],
+      "recomputed": {
+        "bounds": [
+          68.491424,
+          202.63426399999997
+        ],
+        "auc": {
+          "continuous_optimization": 0.6983434319526628,
+          "gridsearch": 0.6988507692307693
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.35576410257807267,
+        0.36320137215755444
+      ],
+      "recomputed": {
+        "bounds": [
+          68.491424,
+          811.1345006
+        ],
+        "auc": {
+          "continuous_optimization": 0.3557641977043901,
+          "gridsearch": 0.36320144337200977
+        },
+        "distinct_costs": {
+          "continuous_optimization": 35,
+          "gridsearch": 96
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.27531402733697696,
+        0.28474611902287517
+      ],
+      "recomputed": {
+        "bounds": [
+          68.491424,
+          1272.7804094000003
+        ],
+        "auc": {
+          "continuous_optimization": 0.275314026852991,
+          "gridsearch": 0.28474614519230323
+        },
+        "distinct_costs": {
+          "continuous_optimization": 41,
+          "gridsearch": 133
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.31927813146677053,
+        0.32962327198182995
+      ],
+      "recomputed": {
+        "bounds": [
+          68.491424,
+          1958.3571560000005
+        ],
+        "auc": {
+          "continuous_optimization": 0.3192780572832825,
+          "gridsearch": 0.3296232422313163
+        },
+        "distinct_costs": {
+          "continuous_optimization": 34,
+          "gridsearch": 93
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        3
+      ],
+      "stored_auc": [
+        0.5320106739557239,
+        0.5321917387919968
+      ],
+      "recomputed": {
+        "bounds": [
+          73.46737699999998,
+          692.7656344999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.5320106652322037,
+          "gridsearch": 0.5321917948717948
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3657568092095823,
+        0.37633827876674775
+      ],
+      "recomputed": {
+        "bounds": [
+          73.46737699999998,
+          1156.8981215
+        ],
+        "auc": {
+          "continuous_optimization": 0.36575677435603554,
+          "gridsearch": 0.37633833337087846
+        },
+        "distinct_costs": {
+          "continuous_optimization": 23,
+          "gridsearch": 60
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        0,
+        4
+      ],
+      "stored_auc": [
+        0.5310924337838157,
+        0.5313963260943189
+      ],
+      "recomputed": {
+        "bounds": [
+          88.11706999999998,
+          2135.760395000001
+        ],
+        "auc": {
+          "continuous_optimization": 0.5310924367939751,
+          "gridsearch": 0.53139641025641
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.6206712467541786,
+        0.6208288047638948
+      ],
+      "recomputed": {
+        "bounds": [
+          68.03958880000002,
+          199.4307808
+        ],
+        "auc": {
+          "continuous_optimization": 0.6206712456635447,
+          "gridsearch": 0.6208287958115182
+        },
+        "distinct_costs": {
+          "continuous_optimization": 15,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.3426773537102721,
+        0.3477099420918851
+      ],
+      "recomputed": {
+        "bounds": [
+          68.67476650000002,
+          797.7681741999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.3426774107638758,
+          "gridsearch": 0.34771006823142614
+        },
+        "distinct_costs": {
+          "continuous_optimization": 32,
+          "gridsearch": 121
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.2787144730439789,
+        0.2877186935444812
+      ],
+      "recomputed": {
+        "bounds": [
+          70.77491350000003,
+          1155.7654705
+        ],
+        "auc": {
+          "continuous_optimization": 0.2787143837392157,
+          "gridsearch": 0.2877186011545789
+        },
+        "distinct_costs": {
+          "continuous_optimization": 34,
+          "gridsearch": 154
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.31657111291884843,
+        0.3260998187837737
+      ],
+      "recomputed": {
+        "bounds": [
+          70.13973580000003,
+          1917.3510267999995
+        ],
+        "auc": {
+          "continuous_optimization": 0.3165711083919271,
+          "gridsearch": 0.3260997895762645
+        },
+        "distinct_costs": {
+          "continuous_optimization": 33,
+          "gridsearch": 105
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.44993082529836503,
+        0.4493853257926046
+      ],
+      "recomputed": {
+        "bounds": [
+          74.0107324,
+          680.6054359000002
+        ],
+        "auc": {
+          "continuous_optimization": 0.44993077786088254,
+          "gridsearch": 0.449385340314136
+        },
+        "distinct_costs": {
+          "continuous_optimization": 16,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.32023483851998114,
+        0.33094596772646456
+      ],
+      "recomputed": {
+        "bounds": [
+          76.1108794,
+          1125.8365999
+        ],
+        "auc": {
+          "continuous_optimization": 0.3202348007448314,
+          "gridsearch": 0.33094578918684314
+        },
+        "distinct_costs": {
+          "continuous_optimization": 23,
+          "gridsearch": 65
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.4505778361948216,
+        0.45117646172976933
+      ],
+      "recomputed": {
+        "bounds": [
+          91.59036400000002,
+          2097.230749
+        ],
+        "auc": {
+          "continuous_optimization": 0.45057782008567354,
+          "gridsearch": 0.4511764397905761
+        },
+        "distinct_costs": {
+          "continuous_optimization": 16,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.27171534081164495,
+        0.2716243621120661
+      ],
+      "recomputed": {
+        "bounds": [
+          148.38042090000002,
+          748.6233473999997
+        ],
+        "auc": {
+          "continuous_optimization": 0.27171534391534397,
+          "gridsearch": 0.27162423280423287
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 39
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.21403539225148793,
+        0.21557798848922627
+      ],
+      "recomputed": {
+        "bounds": [
+          150.4805679,
+          1221.8429360999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.21403543043617834,
+          "gridsearch": 0.21557802183344413
+        },
+        "distinct_costs": {
+          "continuous_optimization": 24,
+          "gridsearch": 82
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.2813701113782435,
+        0.28140354034984283
+      ],
+      "recomputed": {
+        "bounds": [
+          173.28489900000002,
+          1914.3067620000002
+        ],
+        "auc": {
+          "continuous_optimization": 0.2813699757046501,
+          "gridsearch": 0.28140349819059113
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 36
+        }
+      }
+    },
+    {
+      "benchmark": "xsum",
+      "cascade": [
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.13688354981035544,
+        0.13701421771691802
+      ],
+      "recomputed": {
+        "bounds": [
+          660.3794640000001,
+          1103.5104810000003
+        ],
+        "auc": {
+          "continuous_optimization": 0.136883547731889,
+          "gridsearch": 0.1370142180094787
+        },
+        "distinct_costs": {
+          "continuous_optimization": 10,
+          "gridsearch": 11
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        1
+      ],
+      "stored_auc": [
+        0.374466388434607,
+        0.3751843769779343
+      ],
+      "recomputed": {
+        "bounds": [
+          38.6651896,
+          73.30256560000001
+        ],
+        "auc": {
+          "continuous_optimization": 0.3744663964669052,
+          "gridsearch": 0.3751843749999999
+        },
+        "distinct_costs": {
+          "continuous_optimization": 16,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.3302774041125123,
+        0.33508331843994843
+      ],
+      "recomputed": {
+        "bounds": [
+          38.738841,
+          86.06692659999997
+        ],
+        "auc": {
+          "continuous_optimization": 0.3302774065634319,
+          "gridsearch": 0.33508336062844724
+        },
+        "distinct_costs": {
+          "continuous_optimization": 20,
+          "gridsearch": 66
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.13061153472365117,
+        0.1374026064566557
+      ],
+      "recomputed": {
+        "bounds": [
+          38.738841,
+          458.1816841999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.1306110897251886,
+          "gridsearch": 0.1374025869072213
+        },
+        "distinct_costs": {
+          "continuous_optimization": 116,
+          "gridsearch": 279
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.1256979192660448,
+        0.1341688399545281
+      ],
+      "recomputed": {
+        "bounds": [
+          38.738841,
+          489.0338227999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.12569802396891847,
+          "gridsearch": 0.1341701795726819
+        },
+        "distinct_costs": {
+          "continuous_optimization": 164,
+          "gridsearch": 305
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.0987926542325066,
+        0.10509226371166136
+      ],
+      "recomputed": {
+        "bounds": [
+          38.738841,
+          1191.1634082
+        ],
+        "auc": {
+          "continuous_optimization": 0.0987926679415228,
+          "gridsearch": 0.10509393493950153
+        },
+        "distinct_costs": {
+          "continuous_optimization": 87,
+          "gridsearch": 277
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.1371207249291163,
+        0.14412957896580825
+      ],
+      "recomputed": {
+        "bounds": [
+          39.009057999999996,
+          394.8195196
+        ],
+        "auc": {
+          "continuous_optimization": 0.1371207240480793,
+          "gridsearch": 0.14412961772201024
+        },
+        "distinct_costs": {
+          "continuous_optimization": 43,
+          "gridsearch": 81
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.1315158586284635,
+        0.1406403587450572
+      ],
+      "recomputed": {
+        "bounds": [
+          39.009057999999996,
+          431.7779664
+        ],
+        "auc": {
+          "continuous_optimization": 0.13151584142101358,
+          "gridsearch": 0.14064054558558892
+        },
+        "distinct_costs": {
+          "continuous_optimization": 54,
+          "gridsearch": 93
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.21607280476166646,
+        0.23458503491121196
+      ],
+      "recomputed": {
+        "bounds": [
+          39.832258599999996,
+          265.3874129999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.21607280400770854,
+          "gridsearch": 0.23458503095442979
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 82
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        2
+      ],
+      "stored_auc": [
+        0.35810105544654147,
+        0.3583484135875624
+      ],
+      "recomputed": {
+        "bounds": [
+          39.2663224,
+          109.97166639999998
+        ],
+        "auc": {
+          "continuous_optimization": 0.358101056974313,
+          "gridsearch": 0.35834843749999995
+        },
+        "distinct_costs": {
+          "continuous_optimization": 16,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.14107459023793245,
+        0.14795029592322317
+      ],
+      "recomputed": {
+        "bounds": [
+          39.2663224,
+          432.88799700000015
+        ],
+        "auc": {
+          "continuous_optimization": 0.14107460914172656,
+          "gridsearch": 0.14795025221180202
+        },
+        "distinct_costs": {
+          "continuous_optimization": 57,
+          "gridsearch": 82
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.10673669795726792,
+        0.11287136381073848
+      ],
+      "recomputed": {
+        "bounds": [
+          39.2663224,
+          662.7871048000001
+        ],
+        "auc": {
+          "continuous_optimization": 0.10673670428145755,
+          "gridsearch": 0.11287132041567056
+        },
+        "distinct_costs": {
+          "continuous_optimization": 82,
+          "gridsearch": 98
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.0971046490320191,
+        0.10601582648971675
+      ],
+      "recomputed": {
+        "bounds": [
+          39.2663224,
+          1166.1691114
+        ],
+        "auc": {
+          "continuous_optimization": 0.09710465177020745,
+          "gridsearch": 0.1060158379602697
+        },
+        "distinct_costs": {
+          "continuous_optimization": 43,
+          "gridsearch": 79
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        3
+      ],
+      "stored_auc": [
+        0.2977639429177179,
+        0.2975317675612199
+      ],
+      "recomputed": {
+        "bounds": [
+          43.5897944,
+          373.7034583999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.29776394136500756,
+          "gridsearch": 0.2975317708333333
+        },
+        "distinct_costs": {
+          "continuous_optimization": 14,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.26289358002061247,
+        0.27366644503129245
+      ],
+      "recomputed": {
+        "bounds": [
+          43.5897944,
+          435.0892009999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.26289358126020124,
+          "gridsearch": 0.2736668117307133
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 49
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        0,
+        4
+      ],
+      "stored_auc": [
+        0.285828989663079,
+        0.28560157243243134
+      ],
+      "recomputed": {
+        "bounds": [
+          56.761004,
+          1177.1472440000002
+        ],
+        "auc": {
+          "continuous_optimization": 0.2858289894419306,
+          "gridsearch": 0.2856015625
+        },
+        "distinct_costs": {
+          "continuous_optimization": 14,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.18948214298794308,
+        0.19053095235096762
+      ],
+      "recomputed": {
+        "bounds": [
+          44.77146520000001,
+          55.082661200000004
+        ],
+        "auc": {
+          "continuous_optimization": 0.18948214285714285,
+          "gridsearch": 0.1905309523809524
+        },
+        "distinct_costs": {
+          "continuous_optimization": 7,
+          "gridsearch": 8
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.10603610839616906,
+        0.10540705908939418
+      ],
+      "recomputed": {
+        "bounds": [
+          42.2921918,
+          430.56267400000024
+        ],
+        "auc": {
+          "continuous_optimization": 0.10603608396612509,
+          "gridsearch": 0.10540745271586242
+        },
+        "distinct_costs": {
+          "continuous_optimization": 69,
+          "gridsearch": 227
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.0821555704638205,
+        0.0817665064411075
+      ],
+      "recomputed": {
+        "bounds": [
+          42.9550544,
+          673.1363248
+        ],
+        "auc": {
+          "continuous_optimization": 0.08215556146180335,
+          "gridsearch": 0.0817640199720815
+        },
+        "distinct_costs": {
+          "continuous_optimization": 69,
+          "gridsearch": 254
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.08425723978807687,
+        0.08710834456250527
+      ],
+      "recomputed": {
+        "bounds": [
+          43.372088600000005,
+          1183.7187321999997
+        ],
+        "auc": {
+          "continuous_optimization": 0.08425720661072054,
+          "gridsearch": 0.08710956293657868
+        },
+        "distinct_costs": {
+          "continuous_optimization": 67,
+          "gridsearch": 222
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.1035186300230102,
+        0.10344014402792567
+      ],
+      "recomputed": {
+        "bounds": [
+          47.42825719999999,
+          365.5065271999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.10351863013698633,
+          "gridsearch": 0.10344000000000002
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 39
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.098909718393277,
+        0.10035832157346236
+      ],
+      "recomputed": {
+        "bounds": [
+          49.7623952,
+          405.2077087999999
+        ],
+        "auc": {
+          "continuous_optimization": 0.09890969137170103,
+          "gridsearch": 0.10035836357883897
+        },
+        "distinct_costs": {
+          "continuous_optimization": 20,
+          "gridsearch": 49
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.08841696584850378,
+        0.08838638965500589
+      ],
+      "recomputed": {
+        "bounds": [
+          74.59387699999999,
+          1189.1447720000003
+        ],
+        "auc": {
+          "continuous_optimization": 0.08841695026178009,
+          "gridsearch": 0.08838638743455496
+        },
+        "distinct_costs": {
+          "continuous_optimization": 16,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.08836125750694945,
+        0.08810425658815857
+      ],
+      "recomputed": {
+        "bounds": [
+          79.15329439999998,
+          410.64243200000004
+        ],
+        "auc": {
+          "continuous_optimization": 0.08836125846024918,
+          "gridsearch": 0.0881042531120332
+        },
+        "distinct_costs": {
+          "continuous_optimization": 28,
+          "gridsearch": 39
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.08586980191720517,
+        0.0865975069264967
+      ],
+      "recomputed": {
+        "bounds": [
+          80.32036339999999,
+          435.84903560000004
+        ],
+        "auc": {
+          "continuous_optimization": 0.08586980100790258,
+          "gridsearch": 0.0865975093219925
+        },
+        "distinct_costs": {
+          "continuous_optimization": 29,
+          "gridsearch": 54
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.07506152171726799,
+        0.07480506952024812
+      ],
+      "recomputed": {
+        "bounds": [
+          92.32450399999999,
+          1157.858501
+        ],
+        "auc": {
+          "continuous_optimization": 0.075061506632591,
+          "gridsearch": 0.07480503833515884
+        },
+        "distinct_costs": {
+          "continuous_optimization": 36,
+          "gridsearch": 38
+        }
+      }
+    },
+    {
+      "benchmark": "gsm8k",
+      "cascade": [
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.037388715655587657,
+        0.03731284926188738
+      ],
+      "recomputed": {
+        "bounds": [
+          369.5439180000001,
+          578.449269
+        ],
+        "auc": {
+          "continuous_optimization": 0.03738871508379891,
+          "gridsearch": 0.037312849162011205
+        },
+        "distinct_costs": {
+          "continuous_optimization": 25,
+          "gridsearch": 6
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        1
+      ],
+      "stored_auc": [
+        0.6238416707561272,
+        0.6237234447249435
+      ],
+      "recomputed": {
+        "bounds": [
+          13.8923202975057,
+          16.99423245999649
+        ],
+        "auc": {
+          "continuous_optimization": 0.6238416707753378,
+          "gridsearch": 0.6237234440544133
+        },
+        "distinct_costs": {
+          "continuous_optimization": 9,
+          "gridsearch": 19
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.5687206914404191,
+        0.5747521490598065
+      ],
+      "recomputed": {
+        "bounds": [
+          11.317530463281317,
+          42.872940525049664
+        ],
+        "auc": {
+          "continuous_optimization": 0.5687206963922705,
+          "gridsearch": 0.5747525492317106
+        },
+        "distinct_costs": {
+          "continuous_optimization": 25,
+          "gridsearch": 229
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.46125086603814225,
+        0.4642424631301001
+      ],
+      "recomputed": {
+        "bounds": [
+          11.317530463281317,
+          131.2769668785472
+        ],
+        "auc": {
+          "continuous_optimization": 0.4612507564528968,
+          "gridsearch": 0.46424065181194885
+        },
+        "distinct_costs": {
+          "continuous_optimization": 36,
+          "gridsearch": 313
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3727560156953488,
+        0.3744042250452465
+      ],
+      "recomputed": {
+        "bounds": [
+          11.317530463281317,
+          401.17413436392815
+        ],
+        "auc": {
+          "continuous_optimization": 0.37275600227034683,
+          "gridsearch": 0.3744057799503171
+        },
+        "distinct_costs": {
+          "continuous_optimization": 52,
+          "gridsearch": 439
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.39560669116675173,
+        0.40207058089449643
+      ],
+      "recomputed": {
+        "bounds": [
+          11.317530463281317,
+          343.96860850989003
+        ],
+        "auc": {
+          "continuous_optimization": 0.39560669015066624,
+          "gridsearch": 0.40207856618672727
+        },
+        "distinct_costs": {
+          "continuous_optimization": 37,
+          "gridsearch": 366
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.4982944872846553,
+        0.5013898332706782
+      ],
+      "recomputed": {
+        "bounds": [
+          11.317530463281317,
+          109.07947689579446
+        ],
+        "auc": {
+          "continuous_optimization": 0.4982944835600302,
+          "gridsearch": 0.5013885635041477
+        },
+        "distinct_costs": {
+          "continuous_optimization": 27,
+          "gridsearch": 193
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3865919386925647,
+        0.3823198666139983
+      ],
+      "recomputed": {
+        "bounds": [
+          11.317530463281317,
+          379.57909341574106
+        ],
+        "auc": {
+          "continuous_optimization": 0.3865919376557463,
+          "gridsearch": 0.3823219408673953
+        },
+        "distinct_costs": {
+          "continuous_optimization": 37,
+          "gridsearch": 257
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.43699910956170185,
+        0.4423855253243487
+      ],
+      "recomputed": {
+        "bounds": [
+          11.317530463281317,
+          322.1982101769994
+        ],
+        "auc": {
+          "continuous_optimization": 0.43699934218523095,
+          "gridsearch": 0.4423857056944037
+        },
+        "distinct_costs": {
+          "continuous_optimization": 28,
+          "gridsearch": 246
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        2
+      ],
+      "stored_auc": [
+        0.5836654738263405,
+        0.5836423187353572
+      ],
+      "recomputed": {
+        "bounds": [
+          11.366653322807897,
+          34.053348248525005
+        ],
+        "auc": {
+          "continuous_optimization": 0.5836654748647011,
+          "gridsearch": 0.5836423268935254
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.45015122276943165,
+        0.4550337399825871
+      ],
+      "recomputed": {
+        "bounds": [
+          11.366653322807897,
+          122.95954229317331
+        ],
+        "auc": {
+          "continuous_optimization": 0.45015121270321923,
+          "gridsearch": 0.4550337380588751
+        },
+        "distinct_costs": {
+          "continuous_optimization": 32,
+          "gridsearch": 88
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.37165956055765614,
+        0.37006875699469277
+      ],
+      "recomputed": {
+        "bounds": [
+          11.366653322807897,
+          396.4714039859477
+        ],
+        "auc": {
+          "continuous_optimization": 0.3716595611982301,
+          "gridsearch": 0.3700684863501399
+        },
+        "distinct_costs": {
+          "continuous_optimization": 46,
+          "gridsearch": 192
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.38851618432359825,
+        0.3941756896396964
+      ],
+      "recomputed": {
+        "bounds": [
+          11.366653322807897,
+          339.49500877327546
+        ],
+        "auc": {
+          "continuous_optimization": 0.38851617368742747,
+          "gridsearch": 0.3941756916372163
+        },
+        "distinct_costs": {
+          "continuous_optimization": 34,
+          "gridsearch": 110
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        3
+      ],
+      "stored_auc": [
+        0.5262047724330374,
+        0.5263988954028789
+      ],
+      "recomputed": {
+        "bounds": [
+          11.627697361283108,
+          100.35853402122797
+        ],
+        "auc": {
+          "continuous_optimization": 0.5262045652046493,
+          "gridsearch": 0.526398880742502
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.384569205536915,
+        0.3859176094032326
+      ],
+      "recomputed": {
+        "bounds": [
+          11.627697361283108,
+          374.472844748568
+        ],
+        "auc": {
+          "continuous_optimization": 0.38456958328284374,
+          "gridsearch": 0.3859176039860711
+        },
+        "distinct_costs": {
+          "continuous_optimization": 38,
+          "gridsearch": 89
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        0,
+        4
+      ],
+      "stored_auc": [
+        0.4706861725795902,
+        0.4706902270849007
+      ],
+      "recomputed": {
+        "bounds": [
+          12.481880661007375,
+          317.32109215119215
+        ],
+        "auc": {
+          "continuous_optimization": 0.47068596145629205,
+          "gridsearch": 0.47069020879045265
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        1,
+        2
+      ],
+      "stored_auc": [
+        0.5216404326933657,
+        0.5207303560269209
+      ],
+      "recomputed": {
+        "bounds": [
+          10.705801585549723,
+          32.137106278223186
+        ],
+        "auc": {
+          "continuous_optimization": 0.5216404329627948,
+          "gridsearch": 0.5207303157093953
+        },
+        "distinct_costs": {
+          "continuous_optimization": 19,
+          "gridsearch": 38
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        1,
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.43756376843320033,
+        0.4393129181277403
+      ],
+      "recomputed": {
+        "bounds": [
+          10.705801585549723,
+          122.16418445951757
+        ],
+        "auc": {
+          "continuous_optimization": 0.43756383664535253,
+          "gridsearch": 0.43931298197237245
+        },
+        "distinct_costs": {
+          "continuous_optimization": 30,
+          "gridsearch": 133
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3628372220161318,
+        0.3626709436376303
+      ],
+      "recomputed": {
+        "bounds": [
+          10.705801585549723,
+          396.8809442214232
+        ],
+        "auc": {
+          "continuous_optimization": 0.3628372171323265,
+          "gridsearch": 0.3626726005029209
+        },
+        "distinct_costs": {
+          "continuous_optimization": 43,
+          "gridsearch": 263
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        1,
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.38530820497654883,
+        0.3876953092884752
+      ],
+      "recomputed": {
+        "bounds": [
+          10.705801585549723,
+          338.69965093961974
+        ],
+        "auc": {
+          "continuous_optimization": 0.38530820942940247,
+          "gridsearch": 0.38771094983341625
+        },
+        "distinct_costs": {
+          "continuous_optimization": 28,
+          "gridsearch": 173
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        1,
+        3
+      ],
+      "stored_auc": [
+        0.4648592944762837,
+        0.4649549722849723
+      ],
+      "recomputed": {
+        "bounds": [
+          11.358411681737744,
+          99.56317618757227
+        ],
+        "auc": {
+          "continuous_optimization": 0.46485929683023713,
+          "gridsearch": 0.46495495114419866
+        },
+        "distinct_costs": {
+          "continuous_optimization": 19,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        1,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.36658911946557127,
+        0.3675341497466935
+      ],
+      "recomputed": {
+        "bounds": [
+          11.358411681737744,
+          374.88238498404337
+        ],
+        "auc": {
+          "continuous_optimization": 0.36658913073706073,
+          "gridsearch": 0.3675341938997565
+        },
+        "distinct_costs": {
+          "continuous_optimization": 36,
+          "gridsearch": 98
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        1,
+        4
+      ],
+      "stored_auc": [
+        0.4187536188706953,
+        0.41794491199483885
+      ],
+      "recomputed": {
+        "bounds": [
+          13.493869931048419,
+          316.5257343175365
+        ],
+        "auc": {
+          "continuous_optimization": 0.4187536175307198,
+          "gridsearch": 0.4179449415691537
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        2,
+        3
+      ],
+      "stored_auc": [
+        0.4135354150306818,
+        0.41392072484271347
+      ],
+      "recomputed": {
+        "bounds": [
+          25.63488733168966,
+          113.66429445282073
+        ],
+        "auc": {
+          "continuous_optimization": 0.413535413471838,
+          "gridsearch": 0.41392071944330994
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 39
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        2,
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.35281700637709146,
+        0.3519262522864721
+      ],
+      "recomputed": {
+        "bounds": [
+          26.237336366255246,
+          391.99574842211996
+        ],
+        "auc": {
+          "continuous_optimization": 0.3528170069525049,
+          "gridsearch": 0.3519272517994042
+        },
+        "distinct_costs": {
+          "continuous_optimization": 35,
+          "gridsearch": 145
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        2,
+        4
+      ],
+      "stored_auc": [
+        0.3696611887531409,
+        0.36990337979205345
+      ],
+      "recomputed": {
+        "bounds": [
+          31.614170429759547,
+          334.04358578168194
+        ],
+        "auc": {
+          "continuous_optimization": 0.36966118912675616,
+          "gridsearch": 0.36990336526235484
+        },
+        "distinct_costs": {
+          "continuous_optimization": 17,
+          "gridsearch": 40
+        }
+      }
+    },
+    {
+      "benchmark": "truthfulqa",
+      "cascade": [
+        3,
+        4
+      ],
+      "stored_auc": [
+        0.3364970365826676,
+        0.3358433442513079
+      ],
+      "recomputed": {
+        "bounds": [
+          93.6720130645107,
+          369.5936708955475
+        ],
+        "auc": {
+          "continuous_optimization": 0.33649702986783736,
+          "gridsearch": 0.3358433353323254
+        },
+        "distinct_costs": {
+          "continuous_optimization": 18,
+          "gridsearch": 34
+        }
+      }
+    }
+  ]
+}

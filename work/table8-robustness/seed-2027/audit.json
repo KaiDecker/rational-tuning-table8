@@ -1,0 +1,184 @@
+{
+  "author_commit": "0d9c8610de48960420ec2352855555a8c1e2c52f",
+  "niagara_commit": "8f7299a5aa9e4af44feaf780356b24c304011abc",
+  "original_manifest_files_verified": 348,
+  "optimization_budget": {
+    "rt_weight_searches": 2200,
+    "bo_weight_searches": 1636,
+    "bo_rounds": 5869,
+    "bo_candidate_evaluations": 23476
+  },
+  "benchmarks": {
+    "mmlu": {
+      "n_train": 26,
+      "n_test": 1531,
+      "draw_seed": 2027,
+      "cached_train_prompt_overlap_indices": [
+        51
+      ],
+      "selected_train_prompt_overlap_indices": [],
+      "selected_class_counts": {
+        "llama3.2-1b": {
+          "correct": 10,
+          "incorrect": 16
+        },
+        "llama3.2-3b": {
+          "correct": 14,
+          "incorrect": 12
+        },
+        "llama3.1-8b": {
+          "correct": 15,
+          "incorrect": 11
+        },
+        "llama3.1-70b": {
+          "correct": 19,
+          "incorrect": 7
+        },
+        "llama3.1-405b": {
+          "correct": 19,
+          "incorrect": 7
+        }
+      },
+      "train_cache_sha256": "16551f3a99b01032c7c10ee8aac72c43480a0341dac734ef76e0622c56261a53",
+      "test_cache_sha256": "a7e700e3c2ff34a76f1d74e1df6eee53006d5b3a9d16ccfc920980595b7ce09e",
+      "rt_vs_bo": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.34466005861759186,
+        "excluded_cascades": []
+      },
+      "fixed_endpoints": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.2825659513473511,
+        "excluded_cascades": []
+      }
+    },
+    "medmcqa": {
+      "n_train": 26,
+      "n_test": 1000,
+      "draw_seed": 2027,
+      "cached_train_prompt_overlap_indices": [],
+      "selected_train_prompt_overlap_indices": [],
+      "selected_class_counts": {
+        "llama3.2-1b": {
+          "correct": 11,
+          "incorrect": 15
+        },
+        "llama3.2-3b": {
+          "correct": 14,
+          "incorrect": 12
+        },
+        "llama3.1-8b": {
+          "correct": 19,
+          "incorrect": 7
+        },
+        "llama3.1-70b": {
+          "correct": 21,
+          "incorrect": 5
+        },
+        "llama3.1-405b": {
+          "correct": 21,
+          "incorrect": 5
+        }
+      },
+      "train_cache_sha256": "86b3a9966f40b89c9d1dd6cb0f85f1fe505641a9e7b9aae89192a32708cd7e9e",
+      "test_cache_sha256": "37efd0b3a617633c57306b36fc6eade981bf23412fab4a7bd86d9d3e039ef7e4",
+      "rt_vs_bo": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.14568814635276794,
+        "excluded_cascades": []
+      },
+      "fixed_endpoints": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.1515815109014511,
+        "excluded_cascades": []
+      }
+    },
+    "xsum": {
+      "n_train": 29,
+      "n_test": 1000,
+      "draw_seed": 2027,
+      "cached_train_prompt_overlap_indices": [],
+      "selected_train_prompt_overlap_indices": [],
+      "selected_class_counts": {
+        "llama3.2-1b": {
+          "correct": 3,
+          "incorrect": 26
+        },
+        "llama3.2-3b": {
+          "correct": 9,
+          "incorrect": 20
+        },
+        "llama3.1-8b": {
+          "correct": 11,
+          "incorrect": 18
+        },
+        "llama3.1-70b": {
+          "correct": 22,
+          "incorrect": 7
+        },
+        "llama3.1-405b": {
+          "correct": 23,
+          "incorrect": 6
+        }
+      },
+      "train_cache_sha256": "8f8837ff3d1656b5a403a7a0cc94e7ec117fcb4469028c6b102356c7a94b5442",
+      "test_cache_sha256": "9806de9aa7cc5dd59ebc06013caa41fa6511829e6cef8c4738af7f2bdd2eff96",
+      "rt_vs_bo": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.3085457980632782,
+        "excluded_cascades": []
+      },
+      "fixed_endpoints": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.5985996276140213,
+        "excluded_cascades": []
+      }
+    },
+    "gsm8k": {
+      "n_train": 28,
+      "n_test": 1000,
+      "draw_seed": 2027,
+      "cached_train_prompt_overlap_indices": [],
+      "selected_train_prompt_overlap_indices": [],
+      "selected_class_counts": {
+        "llama3.2-1b": {
+          "correct": 7,
+          "incorrect": 21
+        },
+        "llama3.2-3b": {
+          "correct": 19,
+          "incorrect": 9
+        },
+        "llama3.1-8b": {
+          "correct": 19,
+          "incorrect": 9
+        },
+        "llama3.1-70b": {
+          "correct": 24,
+          "incorrect": 4
+        },
+        "llama3.1-405b": {
+          "correct": 23,
+          "incorrect": 5
+        }
+      },
+      "train_cache_sha256": "be5047c99bb5282497fe3ee22d0be6e9e716c903611ec5ad47916e320b3bce48",
+      "test_cache_sha256": "aca3dcec13a85b56de8e10a5fcdd4fbe22dde7b1da69002008f6a0fff37271e4",
+      "rt_vs_bo": {
+        "pairs": 25,
+        "exact_one_sided_p": 0.9994225800037384,
+        "excluded_cascades": [
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      "fixed_endpoints": {
+        "pairs": 26,
+        "exact_one_sided_p": 0.9919868856668472,
+        "excluded_cascades": []
+      }
+    }
+  }
+}

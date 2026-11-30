@@ -1,0 +1,144 @@
+{
+  "sha256": "51aa947408bc2f6223d0bcbbab456722da125271d951125aead0c205b2d49a5c",
+  "source": "work\\author-repo\\experiments\\data\\cascade_comparison_records.pkl",
+  "benchmarks": {
+    "mmlu": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.2880205549618215,
+        "baseline_mean": 0.2880606455906367,
+        "mean_percent_change": -0.0009254504791615215,
+        "rt_wins": 15,
+        "ties": 0,
+        "p_greater": 0.299773707985878,
+        "p_two-sided": 0.599547415971756
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.2880205561000323,
+        "baseline_mean": 0.28806070110422,
+        "mean_percent_change": -0.0009495313202551767,
+        "rt_wins": 15,
+        "ties": 0,
+        "p_greater": 0.2911124974489212,
+        "p_two-sided": 0.5822249948978424
+      },
+      "max_auc_difference": 6.737374121768003e-06
+    },
+    "medmcqa": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.38106708417855895,
+        "baseline_mean": 0.3836971871071209,
+        "mean_percent_change": -0.77632744429371,
+        "rt_wins": 16,
+        "ties": 0,
+        "p_greater": 0.004691272974014282,
+        "p_two-sided": 0.009382545948028564
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.38106708857750543,
+        "baseline_mean": 0.38369859033744835,
+        "mean_percent_change": -0.7766948408568131,
+        "rt_wins": 16,
+        "ties": 0,
+        "p_greater": 0.004691272974014282,
+        "p_two-sided": 0.009382545948028564
+      },
+      "max_auc_difference": 2.5100833556057633e-05
+    },
+    "triviaqa": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.18197886172542876,
+        "baseline_mean": 0.18310982870756126,
+        "mean_percent_change": -0.7046963504965154,
+        "rt_wins": 16,
+        "ties": 0,
+        "p_greater": 0.0075660645961761475,
+        "p_two-sided": 0.015132129192352295
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.18197885914242656,
+        "baseline_mean": 0.1831107577605506,
+        "mean_percent_change": -0.7055392309122906,
+        "rt_wins": 16,
+        "ties": 0,
+        "p_greater": 0.0075660645961761475,
+        "p_two-sided": 0.015132129192352295
+      },
+      "max_auc_difference": 2.3334678580289037e-05
+    },
+    "xsum": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.4084794224786069,
+        "baseline_mean": 0.4135958634622006,
+        "mean_percent_change": -1.485427473348482,
+        "rt_wins": 24,
+        "ties": 0,
+        "p_greater": 8.195638656616211e-07,
+        "p_two-sided": 1.6391277313232422e-06
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.40847941067286997,
+        "baseline_mean": 0.4135958339861182,
+        "mean_percent_change": -1.485428909638841,
+        "rt_wins": 24,
+        "ties": 0,
+        "p_greater": 8.195638656616211e-07,
+        "p_two-sided": 1.6391277313232422e-06
+      },
+      "max_auc_difference": 1.5828120927818823e-06
+    },
+    "gsm8k": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.15898140257929033,
+        "baseline_mean": 0.16277267165369805,
+        "mean_percent_change": -2.482322658704223,
+        "rt_wins": 17,
+        "ties": 0,
+        "p_greater": 0.0003727227449417114,
+        "p_two-sided": 0.0007454454898834229
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.15898138600878514,
+        "baseline_mean": 0.16277276974660518,
+        "mean_percent_change": -2.482382072405076,
+        "rt_wins": 17,
+        "ties": 0,
+        "p_greater": 0.0003727227449417114,
+        "p_two-sided": 0.0007454454898834229
+      },
+      "max_auc_difference": 2.4864690259945865e-06
+    },
+    "truthfulqa": {
+      "from_cached_integrals": {
+        "pairs": 26,
+        "rt_mean": 0.43652216808990996,
+        "baseline_mean": 0.4378327918302608,
+        "mean_percent_change": -0.28810069906814256,
+        "rt_wins": 17,
+        "ties": 0,
+        "p_greater": 0.01359790563583374,
+        "p_two-sided": 0.02719581127166748
+      },
+      "from_cached_curve_points": {
+        "pairs": 26,
+        "rt_mean": 0.4365221727894892,
+        "baseline_mean": 0.437833836316479,
+        "mean_percent_change": -0.28837068362595225,
+        "rt_wins": 17,
+        "ties": 0,
+        "p_greater": 0.01359790563583374,
+        "p_two-sided": 0.02719581127166748
+      },
+      "max_auc_difference": 1.5640544941075696e-05
+    }
+  }
+}

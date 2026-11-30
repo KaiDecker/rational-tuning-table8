@@ -1,0 +1,170 @@
+Optimization terminated successfully.
+         Current function value: 0.641090
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.628920
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.608183
+         Iterations 5
+Optimization terminated successfully.
+         Current function value: 0.586281
+         Iterations 6
+Optimization terminated successfully.
+         Current function value: 0.486987
+         Iterations 6
+truthfulqa 29 training, 517 test
+
+  0%|          | 0/5 [00:00<?, ?it/s]<local-path>.py:905: RuntimeWarning: divide by zero encountered in scalar divide
+  fac = xbar * (1 - xbar) / data.var(ddof=0) - 1
+<local-path>.py:703: RuntimeWarning: invalid value encountered in scalar add
+  func = [s1 - n * (-psiab + sc.psi(a)),
+<local-path>.py:704: RuntimeWarning: invalid value encountered in scalar add
+  s2 - n * (-psiab + sc.psi(b))]
+Converged at iteration 110
+<local-path>.py:882: RuntimeWarning: divide by zero encountered in log
+  h = np.sum((-np.log(u)) ** th, axis=-1)
+Converged at iteration 110
+Converged at iteration 19
+Converged at iteration 110
+Converged at iteration 53
+Converged at iteration 110
+Converged at iteration 55
+
+Converged at iteration 19
+Converged at iteration 53
+Converged at iteration 55
+ 20%|����        | 1/5 [00:49<03:18, 49.59s/it]
+Converged at iteration 19
+Converged at iteration 53
+Converged at iteration 19
+Converged at iteration 55
+ 40%|��������      | 2/5 [02:16<03:35, 71.79s/it]
+Converged at iteration 53
+Converged at iteration 55
+ 60%|������������    | 3/5 [02:30<01:30, 45.35s/it]
+ 80%|����������������  | 4/5 [02:40<00:31, 31.30s/it]
+100%|��������������������| 5/5 [02:40<00:00, 32.11s/it]
+Probability fit 160.58 seconds
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 40.02it/s]
+truthfulqa 0-1 RT/GS 0.13s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 625.36it/s]
+truthfulqa 0-2 RT/GS 0.09s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 43.71it/s]
+
+truthfulqa 1-2 RT/GS 0.22s
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 50%|����������     | 2/4 [00:00<00:00, 19.66it/s]
+100%|��������������������| 4/4 [00:00<00:00, 17.63it/s]
+100%|��������������������| 4/4 [00:00<00:00, 17.91it/s]
+truthfulqa 0-1-2 RT/GS 1.56s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 723.00it/s]
+truthfulqa 0-3 RT/GS 0.06s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 190.29it/s]
+truthfulqa 1-3 RT/GS 0.10s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 571.06it/s]
+truthfulqa 2-3 RT/GS 0.06s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 75%|����������������  | 3/4 [00:00<00:00, 29.23it/s]
+100%|��������������������| 4/4 [00:00<00:00, 29.71it/s]
+truthfulqa 0-1-3 RT/GS 0.59s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 57.68it/s]
+truthfulqa 0-2-3 RT/GS 0.37s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 28.65it/s]
+100%|��������������������| 4/4 [00:00<00:00, 28.65it/s]
+truthfulqa 1-2-3 RT/GS 0.57s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 50%|����������     | 2/4 [00:00<00:00, 13.63it/s]
+100%|��������������������| 4/4 [00:00<00:00, 13.32it/s]
+100%|��������������������| 4/4 [00:00<00:00, 13.34it/s]
+truthfulqa 0-1-2-3 RT/GS 2.20s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 816.57it/s]
+truthfulqa 0-4 RT/GS 0.05s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 633.25it/s]
+truthfulqa 1-4 RT/GS 0.07s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 335.18it/s]
+truthfulqa 2-4 RT/GS 0.06s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 54.29it/s]
+truthfulqa 3-4 RT/GS 0.17s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 43.29it/s]
+truthfulqa 0-1-4 RT/GS 0.58s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 63.93it/s]
+truthfulqa 0-2-4 RT/GS 0.97s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 37.97it/s]
+100%|��������������������| 4/4 [00:00<00:00, 37.78it/s]
+truthfulqa 0-3-4 RT/GS 0.45s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 78.98it/s]
+truthfulqa 1-2-4 RT/GS 0.34s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 42.02it/s]
+truthfulqa 1-3-4 RT/GS 0.79s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|��������������������| 4/4 [00:00<00:00, 52.89it/s]
+truthfulqa 2-3-4 RT/GS 0.82s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 50%|����������     | 2/4 [00:00<00:00, 13.13it/s]
+100%|��������������������| 4/4 [00:00<00:00, 11.83it/s]
+100%|��������������������| 4/4 [00:00<00:00, 12.01it/s]
+truthfulqa 0-1-2-4 RT/GS 1.98s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 50%|����������     | 2/4 [00:00<00:00, 13.74it/s]
+100%|��������������������| 4/4 [00:00<00:00, 13.58it/s]
+100%|��������������������| 4/4 [00:00<00:00, 13.60it/s]
+truthfulqa 0-1-3-4 RT/GS 2.78s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 75%|����������������  | 3/4 [00:00<00:00, 22.21it/s]
+100%|��������������������| 4/4 [00:00<00:00, 22.14it/s]
+truthfulqa 0-2-3-4 RT/GS 1.50s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 50%|����������     | 2/4 [00:00<00:00, 11.55it/s]
+100%|��������������������| 4/4 [00:00<00:00, 14.49it/s]
+100%|��������������������| 4/4 [00:00<00:00, 13.96it/s]
+truthfulqa 1-2-3-4 RT/GS 2.97s
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 25%|������       | 1/4 [00:00<00:01,  1.92it/s]
+ 50%|����������     | 2/4 [00:01<00:01,  1.89it/s]
+ 75%|����������������  | 3/4 [00:01<00:00,  1.77it/s]
+100%|��������������������| 4/4 [00:02<00:00,  1.77it/s]
+100%|��������������������| 4/4 [00:02<00:00,  1.80it/s]
+truthfulqa 0-1-2-3-4 RT/GS 11.82s
