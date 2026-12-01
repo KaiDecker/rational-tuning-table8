@@ -1,4 +1,4 @@
-"""CascadeLab Gradio workflow."""
+"""Gradio workflow for interactive LLM cascade optimization."""
 
 import html
 import json
@@ -131,8 +131,8 @@ CSS = """
 .cascadelab-header p {max-width: 65ch; font-size: 1.05rem;}
 """
 
-with gr.Blocks(title="CascadeLab", delete_cache=(3600, 3600)) as demo:
-    gr.Markdown("# CascadeLab\nTune an LLM cascade, compare held-out cost and error, and inspect the Table 8 evidence.",
+with gr.Blocks(title="Interactive LLM Cascade Optimization", delete_cache=(3600, 3600)) as demo:
+    gr.Markdown("# Interactive LLM Cascade Optimization\nTune an LLM cascade, compare held-out cost and error, and inspect the Table 8 evidence.",
                 elem_classes=["cascadelab-header"])
     with gr.Tab("Cascade Builder"):
         with gr.Row():

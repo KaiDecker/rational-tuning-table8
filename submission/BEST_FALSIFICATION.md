@@ -1,4 +1,6 @@
-# Best Falsification · Rational Tuning Table 8
+# Rational Tuning of LLM Cascades via Probabilistic Modeling
+
+Best Falsification evidence for Table 8. Four training seeds (2026–2029) cover 468 benchmark–cascade comparisons.
 
 **Falsified under the reconstructed protocol and the official hackathon criterion.** With 28–29 balanced training examples per benchmark, our replay found a significant Rational Tuning advantage over Bayesian optimization on zero of the four benchmarks named by the organizers. The paper reported four of four at (p<0.01). The mean per-cascade effect across six benchmarks fell from −4.29% in Table 8 to −0.26% in our replay. [Official claim](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/raw/main/site/p/2501.09345.json) · [Paper v4](https://arxiv.org/abs/2501.09345v4)
 

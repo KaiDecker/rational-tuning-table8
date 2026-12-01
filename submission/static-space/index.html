@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="An independent Table 8 reproduction for the NeurIPS 2026 ML Intern Reproduction Hackathon.">
-  <title>Rational Tuning · Table 8 reproduction</title>
+  <title>Rational Tuning of LLM Cascades via Probabilistic Modeling</title>
   <style>
     :root { color-scheme: light; background: #f1f4ef; color: #152c27; font: 16px/1.6 'Inter', system-ui, sans-serif; }
     body { margin: 0; }
@@ -27,11 +27,12 @@
 <main>
   <header>
     <p class="context">NeurIPS 2026 ML Intern Reproduction Hackathon · Paper 2501.09345</p>
-    <h1>Rational Tuning Table 8</h1>
+    <h1>Rational Tuning of LLM Cascades via Probabilistic Modeling</h1>
     <p><strong>Falsified under the reconstructed protocol and the official hackathon criterion.</strong>
       With 28–29 training examples per benchmark, the reported mean per-cascade AUC change of −4.29%
       was −0.26% in the independent replay. Zero of the four designated benchmarks showed a significant RT advantage.</p>
-    <p><a href="https://github.com/KaiDecker/rational-tuning-table8/blob/main/submission/BEST_FALSIFICATION.md">Read the Best Falsification evidence</a></p>
+    <p>Four training seeds (2026–2029) cover 468 benchmark–cascade comparisons.</p>
+    <p><a href="BEST_FALSIFICATION.md">Read the Best Falsification evidence</a></p>
   </header>
   <section aria-labelledby="comparison">
     <h2 id="comparison">Paper and independent replay</h2>
@@ -47,19 +48,32 @@
       </table>
     </div>
     <p>Negative changes favor RT. Shared cost intervals retain 154 pairs and fixed endpoints cover all 156.
+      The paper reports overall mean RT and BO AUC of 0.325 and 0.338. The replay finds 0.33129 and 0.33366.
+      The paired p-values use a one-sided Wilcoxon signed-rank test.
       Across 312 additional comparisons, MedMCQA at seed 2029 favored RT (−1.67%, p = 0.0211 on shared costs).
-      The original training draw and full HEBO setup are unavailable.</p>
+      The original training indices and full HEBO setup are unavailable. The verdict applies to the reconstructed protocol.</p>
   </section>
   <section aria-labelledby="materials">
     <h2 id="materials">Reproduction materials</h2>
     <ul class="links">
-      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/tree/main/submission">Code, environments and checklist</a></li>
+      <li><a href="SUBMISSION.md">Submission worksheet</a></li>
+      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/tree/main/submission">Code and environments</a></li>
+      <li><a href="results/table8_replay_summary.json">Seed-2026 results</a></li>
       <li><a href="https://github.com/KaiDecker/rational-tuning-table8/releases/tag/v1.0.0-reproduction">Archived data and run logs</a></li>
-      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/blob/main/work/table8_seed_results.md">All seed results</a></li>
-      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/tree/main/submission/trace">Redacted agent-session export</a></li>
-      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/tree/main/cascadelab">Run CascadeLab locally</a></li>
-      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/actions/runs/46405806701">CascadeLab Docker validation</a></li>
+      <li><a href="results/table8_seed_results.md">All seed results</a></li>
+      <li><a href="https://github.com/KaiDecker/rational-tuning-table8/blob/main/work/table8_protocol.md">Protocol and log index</a></li>
+      <li><a href="https://huggingface.co/datasets/KaiDecker/rational-tuning-reproduction-agent-trace">Redacted Agent Trace dataset</a></li>
     </ul>
+  </section>
+  <section aria-labelledby="workflow">
+    <h2 id="workflow">Interactive LLM Cascade Optimization</h2>
+    <p>The existing Gradio app runs locally with Docker. The screenshot shows a live run on synthetic data.
+      Award eligibility for the Docker handoff awaits organizer confirmation.</p>
+    <p><a href="https://github.com/KaiDecker/rational-tuning-table8/tree/main/cascadelab">Run the Gradio app</a> ·
+      <a href="https://github.com/KaiDecker/rational-tuning-table8/actions/runs/46405806701">Docker verification</a></p>
+    <a href="interactive-optimization.png"><img src="interactive-optimization.png" width="1240"
+      style="display:block;width:100%;height:auto;border:1px solid #a8bbb3;border-radius:.55rem"
+      alt="Gradio optimizer results for three methods, with the cost and error plot and policy download"></a>
   </section>
 </main>
 </body>
